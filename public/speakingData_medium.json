@@ -1,0 +1,24 @@
+{
+  "part1": [
+    "Do you enjoy learning new things?",
+    "What kind of things do you usually learn about?",
+    "Did you learn anything new recently?",
+    "Is it important for people to keep learning throughout their lives?",
+    "What's the most difficult thing you've ever tried to learn?"
+  ],
+  "part2": {
+    "topic": "Describe a time when you learned something new.",
+    "points": [
+      "What you learned and how you learned it.",
+      "Why you decided to learn it.",
+      "And explain how you felt about the experience."
+    ]
+  },
+  "part3": [
+    "What are some of the most popular skills for young people to learn in your country today?",
+    "Do you think formal education, like school or university, is the best way to learn new skills? Why or why not?",
+    "How has technology changed the way people learn in recent years?",
+    "Do you believe it's ever too late for someone to learn a new skill?",
+    "What impact do you think lifelong learning has on a society as a whole?"
+  ]
+}

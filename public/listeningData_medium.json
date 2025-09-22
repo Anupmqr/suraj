@@ -1,0 +1,1544 @@
+{
+  "sections": [
+    {
+      "sectionNumber": 1,
+      "audioTranscript": "A: Hello, welcome to City Fitness. How can I help you today?\nB: Hi there. I'm interested in joining the gym. Could you tell me about your membership options?\nA: Certainly. We have a few plans. Our 'Basic Access' membership costs fifty dollars a month, and it gives you full access to all equipment and group classes. If you're looking for more, our 'Premium Plus' plan is eighty dollars monthly, which includes everything in Basic Access, plus personal training sessions and access to our sauna and spa.\nB: Eighty dollars sounds a bit much. What about the Basic Access? Does it include spinning classes?\nA: Yes, all group classes are included. We have spinning, yoga, and circuit training. Our facilities are open from 6 AM to 10 PM on weekdays, and from 8 AM to 6 PM on weekends.\nB: Okay, that's useful. And do you offer any discounts?\nA: We do. Students get a 15% discount on any plan. You just need to show a valid student ID. To sign up, we'll need a form of ID and your bank details. We can get you started right away.\nB: Great, I'll bring my ID tomorrow morning then. Thanks for the information.\nA: You're welcome! We look forward to seeing you.",
+      "audioUrl": "/listening-1758480746188-uonet2.wav",
+      "questions": [
+        {
+          "type": "Completion",
+          "question": "The name of the gym is City ________.",
+          "correctAnswer": "Fitness",
+          "explanation": "The speaker greets the customer with 'Hello, welcome to City Fitness.'"
+        },
+        {
+          "type": "MCQ",
+          "question": "What is included in the 'Basic Access' membership?",
+          "options": [
+            "A. Equipment access only",
+            "B. Equipment and personal training",
+            "C. Equipment and group classes",
+            "D. Equipment, group classes, and sauna",
+            "E. Sauna and spa"
+          ],
+          "correctAnswer": "C",
+          "explanation": "The 'Basic Access' membership includes 'full access to all equipment and group classes'."
+        },
+        {
+          "type": "Completion",
+          "question": "The 'Basic Access' membership costs ________ dollars a month.",
+          "correctAnswer": "fifty",
+          "explanation": "The speaker states, 'Our 'Basic Access' membership costs fifty dollars a month.'"
+        },
+        {
+          "type": "MCQ",
+          "question": "What additional services does the 'Premium Plus' plan offer compared to 'Basic Access'?",
+          "options": [
+            "A. Only personal training sessions",
+            "B. Only access to the sauna and spa",
+            "C. Personal training and sauna/spa access",
+            "D. Extended opening hours",
+            "E. Additional group classes"
+          ],
+          "correctAnswer": "C",
+          "explanation": "'Premium Plus' includes 'personal training sessions and access to our sauna and spa' in addition to 'Basic Access' features."
+        },
+        {
+          "type": "Completion",
+          "question": "On weekends, the gym is open until ________ PM.",
+          "correctAnswer": "6",
+          "explanation": "The facilities are open 'from 8 AM to 6 PM on weekends'."
+        },
+        {
+          "type": "MCQ",
+          "question": "Which of these classes is NOT specifically mentioned as a group class?",
+          "options": [
+            "A. Spinning",
+            "B. Yoga",
+            "C. Zumba",
+            "D. Circuit training",
+            "E. All mentioned"
+          ],
+          "correctAnswer": "C",
+          "explanation": "The speaker lists 'spinning, yoga, and circuit training' but does not mention Zumba."
+        },
+        {
+          "type": "Completion",
+          "question": "Students receive a ________% discount.",
+          "correctAnswer": "15",
+          "explanation": "The speaker says, 'Students get a 15% discount on any plan.'"
+        },
+        {
+          "type": "MCQ",
+          "question": "What is required to prove student eligibility for the discount?",
+          "options": [
+            "A. A letter from their university",
+            "B. A valid student ID",
+            "C. Their class schedule",
+            "D. Proof of enrollment",
+            "E. A parent signature"
+          ],
+          "correctAnswer": "B",
+          "explanation": "To get the discount, students 'just need to show a valid student ID'."
+        },
+        {
+          "type": "Completion",
+          "question": "To sign up, prospective members need a form of ID and their ________ details.",
+          "correctAnswer": "bank",
+          "explanation": "To sign up, 'we'll need a form of ID and your bank details'."
+        },
+        {
+          "type": "MCQ",
+          "question": "When does the customer plan to return to sign up?",
+          "options": [
+            "A. Later today",
+            "B. Tomorrow morning",
+            "C. Next week",
+            "D. This afternoon",
+            "E. In a few days"
+          ],
+          "correctAnswer": "B",
+          "explanation": "The customer says, 'Great, I'll bring my ID tomorrow morning then.'"
+        }
+      ]
+    },
+    {
+      "sectionNumber": 2,
+      "audioTranscript": "Welcome everyone to the Grand Central Museum! My name is Sarah, and I'll be your guide today. Before we begin our main tour, which starts in about fifteen minutes, I’d like to give you a brief overview of what you can expect. This museum is one of the oldest in the city, established in 1898. We have three main floors dedicated to different eras. On the ground floor, you'll find our ancient civilizations exhibit, featuring artifacts from Egypt and Mesopotamia. Our most popular display, the dinosaur fossil collection, is actually located on the first floor. And finally, the second floor houses our modern art gallery. We also have a temporary exhibit on marine life photography currently running on the ground floor, near the main entrance. You'll find the museum shop and café on the lower ground floor. Please don't touch any of the exhibits, and enjoy your visit!",
+      "audioUrl": "/listening-1758480768426-ognys7.wav",
+      "questions": [
+        {
+          "type": "Completion",
+          "question": "The name of the museum is the Grand Central ________.",
+          "correctAnswer": "Museum",
+          "explanation": "The speaker welcomes visitors to 'the Grand Central Museum'."
+        },
+        {
+          "type": "MCQ",
+          "question": "What is the guide's name?",
+          "options": [
+            "A. Sandra",
+            "B. Sarah",
+            "C. Susan",
+            "D. Samantha",
+            "E. Sally"
+          ],
+          "correctAnswer": "B",
+          "explanation": "The guide introduces herself, 'My name is Sarah'."
+        },
+        {
+          "type": "Completion",
+          "question": "The museum was established in the year ________.",
+          "correctAnswer": "1898",
+          "explanation": "The speaker states the museum was 'established in 1898'."
+        },
+        {
+          "type": "MCQ",
+          "question": "How many main floors are dedicated to different eras?",
+          "options": [
+            "A. Two",
+            "B. Three",
+            "C. Four",
+            "D. Five",
+            "E. Six"
+          ],
+          "correctAnswer": "B",
+          "explanation": "The guide mentions, 'We have three main floors dedicated to different eras.'"
+        },
+        {
+          "type": "Completion",
+          "question": "The ancient civilizations exhibit is located on the ________ floor.",
+          "correctAnswer": "ground",
+          "explanation": "The speaker specifies, 'On the ground floor, you'll find our ancient civilizations exhibit'."
+        },
+        {
+          "type": "MCQ",
+          "question": "Which exhibit is described as the 'most popular display'?",
+          "options": [
+            "A. Ancient civilizations",
+            "B. Modern art gallery",
+            "C. Dinosaur fossil collection",
+            "D. Marine life photography",
+            "E. Egyptian artifacts"
+          ],
+          "correctAnswer": "C",
+          "explanation": "The guide states, 'Our most popular display, the dinosaur fossil collection, is actually located on the first floor'."
+        },
+        {
+          "type": "Completion",
+          "question": "The temporary exhibit is about marine life ________.",
+          "correctAnswer": "photography",
+          "explanation": "The guide mentions, 'a temporary exhibit on marine life photography'."
+        },
+        {
+          "type": "MCQ",
+          "question": "Where is the modern art gallery located?",
+          "options": [
+            "A. Ground floor",
+            "B. First floor",
+            "C. Second floor",
+            "D. Lower ground floor",
+            "E. Near the main entrance"
+          ],
+          "correctAnswer": "C",
+          "explanation": "The guide says, 'the second floor houses our modern art gallery'."
+        },
+        {
+          "type": "Completion",
+          "question": "The museum shop is located on the lower ________ floor.",
+          "correctAnswer": "ground",
+          "explanation": "The museum shop and café are 'on the lower ground floor'."
+        },
+        {
+          "type": "MCQ",
+          "question": "What is the main instruction given to visitors about the exhibits?",
+          "options": [
+            "A. Take photos",
+            "B. Keep quiet",
+            "C. Do not touch",
+            "D. Follow the arrows",
+            "E. Ask questions"
+          ],
+          "correctAnswer": "C",
+          "explanation": "The guide concludes with, 'Please don't touch any of the exhibits'."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 3,
+      "audioTranscript": "Tutor: So, Student A and Student B, let's discuss your upcoming research project. How are you progressing with your topic selection?\nStudent A: Hi Professor. We've decided to focus on the impact of climate change on coastal communities, specifically looking at adaptation strategies.\nStudent B: Yes, we found a lot of interesting data on sea level rise and its socio-economic effects. We're a bit stuck on the methodology, though.\nTutor: That's an excellent topic, very relevant. For methodology, have you considered a case study approach? It would allow for in-depth analysis of specific communities. Perhaps a comparative study between two different coastal regions?\nStudent A: A comparative case study sounds good. We were thinking of quantitative data initially, but qualitative interviews with residents could add so much depth.\nStudent B: I agree. We could combine both. For our literature review, I found a journal called 'Environmental Perspectives' which has some relevant articles.\nTutor: 'Environmental Perspectives' is a great resource. Make sure you also check out 'Coastal Dynamics Quarterly'. Your initial proposal is due by next Friday, so aim to have your chosen methodology outlined clearly, with at least two potential case study locations. And remember to properly cite all your sources.",
+      "audioUrl": "/listening-1758480797419-vykof4.wav",
+      "questions": [
+        {
+          "type": "MCQ",
+          "question": "What is the main focus of Student A and Student B's research project?",
+          "options": [
+            "A. The history of coastal communities",
+            "B. Economic development in coastal areas",
+            "C. Climate change impact on coastal communities",
+            "D. Marine biodiversity conservation",
+            "E. Urban planning in coastal cities"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Student A states, 'We've decided to focus on the impact of climate change on coastal communities'."
+        },
+        {
+          "type": "Completion",
+          "question": "Student B mentions that they found data on sea level rise and its ________ effects.",
+          "correctAnswer": "socio-economic",
+          "explanation": "Student B says, 'We found a lot of interesting data on sea level rise and its socio-economic effects'."
+        },
+        {
+          "type": "MCQ",
+          "question": "What are the students 'a bit stuck on'?",
+          "options": [
+            "A. Finding a topic",
+            "B. Collecting data",
+            "C. Deciding on the methodology",
+            "D. Writing the introduction",
+            "E. Accessing academic journals"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Student B admits, 'We're a bit stuck on the methodology, though'."
+        },
+        {
+          "type": "Completion",
+          "question": "The tutor suggests using a ________ study approach for their methodology.",
+          "correctAnswer": "case",
+          "explanation": "The tutor asks, 'have you considered a case study approach?'"
+        },
+        {
+          "type": "MCQ",
+          "question": "Student A believes that 'qualitative interviews with residents' would add what to their research?",
+          "options": [
+            "A. More quantitative data",
+            "B. Financial information",
+            "C. Depth",
+            "D. Statistical analysis",
+            "E. Geographical context"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Student A suggests 'qualitative interviews with residents could add so much depth'."
+        },
+        {
+          "type": "Completion",
+          "question": "Student B found relevant articles in a journal called 'Environmental ________'.",
+          "correctAnswer": "Perspectives",
+          "explanation": "Student B says, 'I found a journal called 'Environmental Perspectives''."
+        },
+        {
+          "type": "MCQ",
+          "question": "What additional journal does the tutor recommend?",
+          "options": [
+            "A. 'Oceanography Today'",
+            "B. 'Climate Change Review'",
+            "C. 'Coastal Dynamics Quarterly'",
+            "D. 'Global Environmental Studies'",
+            "E. 'Marine Biology Journal'"
+          ],
+          "correctAnswer": "C",
+          "explanation": "The tutor recommends, 'make sure you also check out 'Coastal Dynamics Quarterly''."
+        },
+        {
+          "type": "Completion",
+          "question": "The initial proposal is due by next ________.",
+          "correctAnswer": "Friday",
+          "explanation": "The tutor states, 'Your initial proposal is due by next Friday'."
+        },
+        {
+          "type": "MCQ",
+          "question": "How many potential case study locations should the students aim to outline?",
+          "options": [
+            "A. At least one",
+            "B. Exactly two",
+            "C. At least two",
+            "D. Three or more",
+            "E. No specific number"
+          ],
+          "correctAnswer": "C",
+          "explanation": "The tutor advises, 'aim to have your chosen methodology outlined clearly, with at least two potential case study locations'."
+        },
+        {
+          "type": "Completion",
+          "question": "The tutor reminds the students to properly ________ all their sources.",
+          "correctAnswer": "cite",
+          "explanation": "The tutor concludes with, 'And remember to properly cite all your sources'."
+        }
+      ]
+    },
+    {
+      "sectionNumber": 4,
+      "audioTranscript": "Good morning, everyone. Today, we'll delve into the fascinating world of renewable energy. For decades, our planet has relied heavily on fossil fuels, but the imperative for sustainable alternatives has never been clearer. Renewable energy sources – like solar, wind, and hydropower – harness natural processes that replenish constantly. The global shift towards these sources is driven by concerns over climate change and energy security. Solar power, for example, has seen remarkable growth. In 2020, it accounted for over 3% of global electricity generation, a figure projected to rise significantly. Wind energy, another prominent player, faces challenges like intermittency, meaning it's not always available. This necessitates robust energy storage solutions, such as battery technology or pumped-hydro storage. Geothermal energy, which taps into the Earth's internal heat, is particularly promising in volcanically active regions. Hydropower remains a major contributor, especially in countries with abundant rivers, and is often combined with other sources for grid stability. While nuclear energy is carbon-free, it presents its own set of unique safety and waste disposal challenges. The key to wider adoption of renewables lies in improving efficiency and reducing infrastructure costs. Our future energy landscape will undoubtedly be a diverse mix, balancing these various technologies.",
+      "audioUrl": "/listening-1758480833685-0cw6oo.wav",
+      "questions": [
+        {
+          "type": "MCQ",
+          "question": "What has the planet relied heavily on for decades?",
+          "options": [
+            "A. Renewable energy",
+            "B. Nuclear power",
+            "C. Fossil fuels",
+            "D. Hydropower",
+            "E. Solar energy"
+          ],
+          "correctAnswer": "C",
+          "explanation": "The lecturer states, 'For decades, our planet has relied heavily on fossil fuels'."
+        },
+        {
+          "type": "Completion",
+          "question": "The global shift towards renewable sources is driven by climate change and energy ________.",
+          "correctAnswer": "security",
+          "explanation": "The shift is 'driven by concerns over climate change and energy security'."
+        },
+        {
+          "type": "MCQ",
+          "question": "What percentage of global electricity generation did solar power account for in 2020?",
+          "options": [
+            "A. Less than 1%",
+            "B. Exactly 2%",
+            "C. Over 3%",
+            "D. Around 5%",
+            "E. More than 10%"
+          ],
+          "correctAnswer": "C",
+          "explanation": "The lecture notes, 'In 2020, it accounted for over 3% of global electricity generation'."
+        },
+        {
+          "type": "Completion",
+          "question": "Wind energy faces challenges like ________, meaning it's not always available.",
+          "correctAnswer": "intermittency",
+          "explanation": "Wind energy 'faces challenges like intermittency, meaning it's not always available'."
+        },
+        {
+          "type": "MCQ",
+          "question": "What are robust energy storage solutions needed for?",
+          "options": [
+            "A. Reducing infrastructure costs",
+            "B. Managing the intermittency of wind energy",
+            "C. Increasing solar panel efficiency",
+            "D. Disposing of nuclear waste",
+            "E. Powering volcanically active regions"
+          ],
+          "correctAnswer": "B",
+          "explanation": "Robust energy storage solutions are needed because wind energy faces 'intermittency'."
+        },
+        {
+          "type": "Completion",
+          "question": "Geothermal energy is particularly promising in ________ active regions.",
+          "correctAnswer": "volcanically",
+          "explanation": "Geothermal energy 'is particularly promising in volcanically active regions'."
+        },
+        {
+          "type": "MCQ",
+          "question": "What is hydropower often combined with for grid stability?",
+          "options": [
+            "A. Geothermal energy",
+            "B. Solar power",
+            "C. Other sources",
+            "D. Fossil fuels",
+            "E. Nuclear energy"
+          ],
+          "correctAnswer": "C",
+          "explanation": "Hydropower 'is often combined with other sources for grid stability'."
+        },
+        {
+          "type": "Completion",
+          "question": "Nuclear energy presents safety and waste ________ challenges.",
+          "correctAnswer": "disposal",
+          "explanation": "Nuclear energy 'presents its own set of unique safety and waste disposal challenges'."
+        },
+        {
+          "type": "MCQ",
+          "question": "What two factors are key to wider adoption of renewables?",
+          "options": [
+            "A. Government subsidies and public acceptance",
+            "B. Improving efficiency and reducing infrastructure costs",
+            "C. International agreements and new discoveries",
+            "D. Increased production and lower tariffs",
+            "E. Better weather forecasting and grid modernization"
+          ],
+          "correctAnswer": "B",
+          "explanation": "The lecturer states, 'The key to wider adoption of renewables lies in improving efficiency and reducing infrastructure costs'."
+        },
+        {
+          "type": "Completion",
+          "question": "The future energy landscape will be a ________ mix of technologies.",
+          "correctAnswer": "diverse",
+          "explanation": "The lecturer concludes, 'Our future energy landscape will undoubtedly be a diverse mix'."
+        }
+      ]
+    }
+  ],
+  "_history": [
+    {
+      "sections": [
+        {
+          "sectionNumber": 1,
+          "audioTranscript": "A: Good morning, City Sports Centre. How can I help you?\nB: Hi, I'd like to enquire about membership, please. I'm new to the area.\nA: Certainly! We have a few options. Our standard Gold Membership is £45 a month, which includes unlimited access to the gym, swimming pool, and all fitness classes. There's also a one-off joining fee of £20.\nB: That sounds interesting. Do you offer any discounts for students?\nA: Yes, we do! Our Student Membership is £30 a month, with no joining fee. It includes gym and pool access, but classes are an extra £5 per class. You'll need a valid student ID, of course.\nB: I see. And what are your opening hours?\nA: We're open from 6 AM to 10 PM on weekdays, and 8 AM to 8 PM on weekends. The pool closes 30 minutes before the centre each day.\nB: Okay, great. So, if I sign up for the Gold Membership, can I pay monthly?\nA: Absolutely, yes. All memberships are paid monthly by direct debit. You can cancel with one month's notice.",
+          "audioUrl": "/listening-1758480372588-bffak2.wav",
+          "questions": [
+            {
+              "type": "Completion",
+              "question": "The standard Gold Membership costs £_________ per month.",
+              "correctAnswer": "45",
+              "explanation": "The speaker states the Gold Membership is '£45 a month'."
+            },
+            {
+              "type": "Completion",
+              "question": "For Gold Membership, there is a one-off joining fee of £_________.",
+              "correctAnswer": "20",
+              "explanation": "The joining fee for Gold Membership is explicitly mentioned as '£20'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Which amenity is NOT included in the Student Membership?",
+              "options": [
+                "A. Gym access",
+                "B. Swimming pool",
+                "C. Fitness classes",
+                "D. Changing rooms"
+              ],
+              "correctAnswer": "C",
+              "explanation": "Student Membership includes gym and pool, but classes are 'an extra £5 per class'."
+            },
+            {
+              "type": "Completion",
+              "question": "Student Membership does not require a _________ fee.",
+              "correctAnswer": "joining",
+              "explanation": "The speaker says, 'Student Membership is £30 a month, with no joining fee'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is required to get a Student Membership?",
+              "options": [
+                "A. A letter from a university",
+                "B. A valid student ID",
+                "C. Proof of age",
+                "D. A parental consent form"
+              ],
+              "correctAnswer": "B",
+              "explanation": "The speaker mentions, 'You'll need a valid student ID, of course.'"
+            },
+            {
+              "type": "Completion",
+              "question": "On weekdays, the Sports Centre opens at _________ AM.",
+              "correctAnswer": "6",
+              "explanation": "The centre is open 'from 6 AM to 10 PM on weekdays'."
+            },
+            {
+              "type": "Completion",
+              "question": "The Sports Centre closes at 8 PM on _________.",
+              "correctAnswer": "weekends",
+              "explanation": "Opening hours are '8 AM to 8 PM on weekends'."
+            },
+            {
+              "type": "MCQ",
+              "question": "How long before the centre closes does the pool shut?",
+              "options": [
+                "A. 15 minutes",
+                "B. 20 minutes",
+                "C. 30 minutes",
+                "D. 45 minutes"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The pool 'closes 30 minutes before the centre each day'."
+            },
+            {
+              "type": "Completion",
+              "question": "All memberships are paid monthly by _________.",
+              "correctAnswer": "direct debit",
+              "explanation": "It's stated, 'All memberships are paid monthly by direct debit'."
+            },
+            {
+              "type": "Completion",
+              "question": "To cancel a membership, one month's _________ is required.",
+              "correctAnswer": "notice",
+              "explanation": "The speaker says, 'You can cancel with one month's notice'."
+            }
+          ]
+        },
+        {
+          "sectionNumber": 2,
+          "audioTranscript": "Welcome, everyone, to the Grand City Museum's special exhibition, 'Echoes of Ancient Civilisations'. Before you begin your self-guided tour, please allow me to share a few important details. This exhibition is located on the second floor, accessible via the main staircase or the lift to your left. We recommend allowing at least two hours to fully appreciate all the artefacts and interactive displays. Photography is permitted, but please, no flash, as this can damage the delicate items. Also, remember that food and drink are not allowed inside the exhibition halls; there is a cafe located on the ground floor next to the gift shop. For families with young children, we have a free activity pack available at the information desk. Simply ask one of our staff members. Restrooms are located on every floor. Finally, please keep your voice down to ensure a pleasant experience for all visitors. Enjoy your visit!",
+          "audioUrl": "/listening-1758480397906-6v1s4o.wav",
+          "questions": [
+            {
+              "type": "Completion",
+              "question": "The special exhibition is called 'Echoes of Ancient _________'.",
+              "correctAnswer": "Civilisations",
+              "explanation": "The exhibition's full title is 'Echoes of Ancient Civilisations'."
+            },
+            {
+              "type": "Completion",
+              "question": "The exhibition is located on the _________ floor.",
+              "correctAnswer": "second",
+              "explanation": "The speaker explicitly states, 'This exhibition is located on the second floor'."
+            },
+            {
+              "type": "MCQ",
+              "question": "How can visitors reach the exhibition?",
+              "options": [
+                "A. Only by the main staircase",
+                "B. Only by the lift",
+                "C. By main staircase or lift",
+                "D. Through the gift shop"
+              ],
+              "correctAnswer": "C",
+              "explanation": "Visitors can use 'the main staircase or the lift to your left'."
+            },
+            {
+              "type": "Completion",
+              "question": "Visitors should allow at least _________ hours for the exhibition.",
+              "correctAnswer": "two",
+              "explanation": "The recommendation is 'at least two hours to fully appreciate' the exhibition."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is the rule regarding photography?",
+              "options": [
+                "A. It is completely forbidden.",
+                "B. It is allowed without flash.",
+                "C. It is allowed only in certain areas.",
+                "D. It requires a special permit."
+              ],
+              "correctAnswer": "B",
+              "explanation": "Photography is permitted, 'but please, no flash'."
+            },
+            {
+              "type": "Completion",
+              "question": "Food and drink are not allowed inside the exhibition _________.",
+              "correctAnswer": "halls",
+              "explanation": "It's mentioned that 'food and drink are not allowed inside the exhibition halls'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Where is the cafe located?",
+              "options": [
+                "A. On the second floor",
+                "B. Next to the main staircase",
+                "C. On the ground floor near the gift shop",
+                "D. Inside the exhibition"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The cafe is 'on the ground floor next to the gift shop'."
+            },
+            {
+              "type": "Completion",
+              "question": "Families with young children can get a free activity pack from the _________.",
+              "correctAnswer": "information desk",
+              "explanation": "Activity packs are 'available at the information desk'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Where are the restrooms located?",
+              "options": [
+                "A. Only on the ground floor",
+                "B. Only on the second floor",
+                "C. On every floor",
+                "D. Near the cafe"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The speaker states, 'Restrooms are located on every floor'."
+            },
+            {
+              "type": "Completion",
+              "question": "Visitors are asked to keep their _________ down.",
+              "correctAnswer": "voice",
+              "explanation": "The final instruction is 'please keep your voice down'."
+            }
+          ]
+        },
+        {
+          "sectionNumber": 3,
+          "audioTranscript": "Tutor: Good morning, everyone. Let's discuss your upcoming group project on sustainable urban planning. How are you both progressing?\nStudent A: Good morning, Tutor. I think we're making progress. My main concern is the data collection phase. There's so much information out there, it's hard to narrow it down.\nStudent B: Yes, I agree. And I'm a bit worried about the presentation itself – making sure our findings are clear and engaging.\nTutor: Those are valid points. Student A, for data collection, remember to focus on reliable sources like peer-reviewed journals and government reports. Perhaps choose one specific urban area as a case study to limit the scope. That should help.\nStudent A: That's a good idea. We were thinking globally, which is probably too broad.\nTutor: Exactly. And Student B, regarding the presentation, structure is key. Start with a clear introduction, present your findings logically, and always conclude with recommendations. Visual aids are crucial, but don't overload them with text. Simple graphs and images are often more effective.\nStudent B: Okay, so a clear structure and effective visuals. Got it.\nTutor: Also, remember the deadline is Friday, the 24th, at 4 PM. Submit it electronically through the university portal. And please ensure everyone in the group contributes equally.",
+          "audioUrl": "/listening-1758480432218-9hu8wj.wav",
+          "questions": [
+            {
+              "type": "Completion",
+              "question": "The group project is about sustainable urban _________.",
+              "correctAnswer": "planning",
+              "explanation": "The tutor introduces the project as 'sustainable urban planning'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is Student A's primary concern about the project?",
+              "options": [
+                "A. Finding group members",
+                "B. The topic is too difficult",
+                "C. Managing data collection",
+                "D. Preparing the presentation"
+              ],
+              "correctAnswer": "C",
+              "explanation": "Student A states, 'My main concern is the data collection phase.'"
+            },
+            {
+              "type": "Completion",
+              "question": "Student B is worried about making the _________ clear and engaging.",
+              "correctAnswer": "presentation",
+              "explanation": "Student B expresses worry about 'the presentation itself – making sure our findings are clear and engaging'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Which source does the tutor NOT suggest for data collection?",
+              "options": [
+                "A. Peer-reviewed journals",
+                "B. Government reports",
+                "C. Blogs and social media",
+                "D. Academic research papers"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The tutor recommends 'peer-reviewed journals and government reports', implying reliable academic sources, not informal blogs."
+            },
+            {
+              "type": "Completion",
+              "question": "The tutor suggests choosing one specific urban area as a _________ study.",
+              "correctAnswer": "case",
+              "explanation": "The tutor advises to 'choose one specific urban area as a case study'."
+            },
+            {
+              "type": "MCQ",
+              "question": "According to the tutor, what is key for the presentation?",
+              "options": [
+                "A. Having many slides",
+                "B. Using complex language",
+                "C. Structure",
+                "D. Speaking for a long time"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The tutor states, 'regarding the presentation, structure is key'."
+            },
+            {
+              "type": "Completion",
+              "question": "The tutor advises against overloading visual aids with _________.",
+              "correctAnswer": "text",
+              "explanation": "The tutor says, 'don't overload them with text'."
+            },
+            {
+              "type": "Completion",
+              "question": "The deadline for the project is Friday, the _________.",
+              "correctAnswer": "24th",
+              "explanation": "The tutor reminds them, 'the deadline is Friday, the 24th'."
+            },
+            {
+              "type": "MCQ",
+              "question": "How should the project be submitted?",
+              "options": [
+                "A. In person to the tutor",
+                "B. By email",
+                "C. Through the university portal",
+                "D. Via postal service"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The tutor instructs, 'Submit it electronically through the university portal'."
+            },
+            {
+              "type": "Completion",
+              "question": "The tutor also emphasizes that everyone in the group must contribute _________.",
+              "correctAnswer": "equally",
+              "explanation": "The final instruction is 'please ensure everyone in the group contributes equally'."
+            }
+          ]
+        },
+        {
+          "sectionNumber": 4,
+          "audioTranscript": "Good morning, everyone. Today, we'll delve into the fascinating world of biomimicry – an innovative approach to design that seeks sustainable solutions to human challenges by emulating nature's time-tested patterns and strategies. The term itself, 'biomimicry,' comes from the Greek words 'bios,' meaning life, and 'mimesis,' meaning to imitate. Essentially, it's about learning from and then replicating natural processes and designs. A classic example is the Velcro fastener, invented by George de Mestral in 1941. He noticed how burrs clung to his dog's fur using tiny hooks and loops, and he applied this principle to create a new type of fastening. More recently, the Shinkansen bullet train in Japan was redesigned with a nose cone inspired by the kingfisher's beak. This bird's streamlined beak allows it to dive into water with minimal splash, and applying this shape to the train significantly reduced noise pollution and air resistance, especially when entering tunnels. Biomimicry isn't just about copying; it's about understanding the underlying principles and adapting them. It offers a powerful framework for developing products and processes that are inherently sustainable.",
+          "audioUrl": "/listening-1758480460874-y1xjvp.wav",
+          "questions": [
+            {
+              "type": "Completion",
+              "question": "Biomimicry is an innovative approach to design that seeks _________ solutions.",
+              "correctAnswer": "sustainable",
+              "explanation": "Biomimicry 'seeks sustainable solutions to human challenges'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is the primary goal of biomimicry?",
+              "options": [
+                "A. To simply copy nature's designs.",
+                "B. To create artificial intelligence.",
+                "C. To solve human challenges by learning from nature.",
+                "D. To document all species on Earth."
+              ],
+              "correctAnswer": "C",
+              "explanation": "Biomimicry 'seeks sustainable solutions to human challenges by emulating nature's time-tested patterns and strategies'."
+            },
+            {
+              "type": "Completion",
+              "question": "The term 'biomimicry' originates from Greek words, with 'bios' meaning _________.",
+              "correctAnswer": "life",
+              "explanation": "The lecturer explains 'bios,' meaning life."
+            },
+            {
+              "type": "Completion",
+              "question": "The other Greek word, 'mimesis,' means to _________.",
+              "correctAnswer": "imitate",
+              "explanation": "The lecturer explains 'mimesis,' meaning to imitate."
+            },
+            {
+              "type": "MCQ",
+              "question": "Who invented the Velcro fastener?",
+              "options": [
+                "A. A Japanese engineer",
+                "B. George de Mestral",
+                "C. A team of scientists",
+                "D. A kingfisher bird"
+              ],
+              "correctAnswer": "B",
+              "explanation": "The Velcro fastener was 'invented by George de Mestral in 1941'."
+            },
+            {
+              "type": "Completion",
+              "question": "The Velcro fastener was inspired by how _________ clung to a dog's fur.",
+              "correctAnswer": "burrs",
+              "explanation": "De Mestral 'noticed how burrs clung to his dog's fur'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What animal inspired the redesign of the Shinkansen bullet train's nose cone?",
+              "options": [
+                "A. A dolphin",
+                "B. An eagle",
+                "C. A kingfisher",
+                "D. A shark"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The bullet train's nose cone was 'inspired by the kingfisher's beak'."
+            },
+            {
+              "type": "Completion",
+              "question": "The kingfisher's beak allows it to dive into water with minimal _________.",
+              "correctAnswer": "splash",
+              "explanation": "The bird's beak 'allows it to dive into water with minimal splash'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What was one benefit of applying the kingfisher's beak shape to the train?",
+              "options": [
+                "A. Increased passenger capacity",
+                "B. Reduced fuel consumption",
+                "C. Significantly reduced noise pollution",
+                "D. Faster overall speed"
+              ],
+              "correctAnswer": "C",
+              "explanation": "Applying this shape 'significantly reduced noise pollution and air resistance'."
+            },
+            {
+              "type": "Completion",
+              "question": "Biomimicry provides a powerful framework for developing products and processes that are inherently _________.",
+              "correctAnswer": "sustainable",
+              "explanation": "It offers 'a powerful framework for developing products and processes that are inherently sustainable'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "sectionNumber": 1,
+          "audioTranscript": "A: Good morning, City Fitness. How can I help you?\nB: Hi there. I'm calling to enquire about membership options. I'm new to the area and looking for a gym.\nA: Welcome! We have a few different packages. Our most popular is the 'Premium Pass', which includes access to all facilities, including the swimming pool and sauna, plus unlimited classes.\nB: That sounds interesting. What about the cost? Is there a joining fee?\nA: For the Premium Pass, it's 60 pounds per month. There's no joining fee if you sign up for a year. Otherwise, it's a one-off 30 pounds fee.\nB: Hmm, 60 a month is a bit much. Do you have anything simpler, maybe just for the gym equipment?\nA: Yes, we do. Our 'Flexi-Gym' membership is 35 pounds a month. That gives you access to the main gym area only, during opening hours. No classes or pool with that one.\nB: Okay, that's more like it. And are there any off-peak options?\nA: We offer a 'Daytime Saver' for 25 pounds a month. It’s for access between 9 AM and 4 PM on weekdays only. Still includes the gym equipment. If you'd like to visit, we offer a free trial session.\nB: A free trial sounds great. I'll think about it and maybe drop by next week. Thanks for your help!\nA: You're welcome. Have a good day!",
+          "audioUrl": "/listening-1758480604784-aa0guf.wav",
+          "questions": [
+            {
+              "type": "MCQ",
+              "question": "What is the primary reason the caller (B) is contacting City Fitness?",
+              "options": [
+                "A. To complain about a service.",
+                "B. To book a personal training session.",
+                "C. To enquire about membership options.",
+                "D. To cancel an existing membership."
+              ],
+              "correctAnswer": "C",
+              "explanation": "The caller states, 'I'm calling to enquire about membership options.'"
+            },
+            {
+              "type": "Completion",
+              "question": "The 'Premium Pass' includes access to the swimming pool, sauna, and unlimited ____.",
+              "correctAnswer": "classes",
+              "explanation": "The speaker mentions 'unlimited classes' as part of the Premium Pass."
+            },
+            {
+              "type": "Completion",
+              "question": "The monthly cost for the 'Premium Pass' is ____ pounds.",
+              "correctAnswer": "60",
+              "explanation": "The monthly cost for the Premium Pass is stated as '60 pounds per month'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is required to avoid paying the 30 pounds joining fee for the Premium Pass?",
+              "options": [
+                "A. Signing up for two years.",
+                "B. Paying three months in advance.",
+                "C. Signing up for a year.",
+                "D. Being a student."
+              ],
+              "correctAnswer": "C",
+              "explanation": "The speaker says 'There's no joining fee if you sign up for a year.'"
+            },
+            {
+              "type": "Completion",
+              "question": "The caller finds the 'Premium Pass' to be a bit too ____.",
+              "correctAnswer": "much",
+              "explanation": "The caller states, 'Hmm, 60 a month is a bit much.'"
+            },
+            {
+              "type": "Completion",
+              "question": "The 'Flexi-Gym' membership costs ____ pounds per month.",
+              "correctAnswer": "35",
+              "explanation": "The 'Flexi-Gym' membership is '35 pounds a month'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is NOT included in the 'Flexi-Gym' membership?",
+              "options": [
+                "A. Access to the main gym area.",
+                "B. Unlimited classes.",
+                "C. Access during opening hours.",
+                "D. Gym equipment."
+              ],
+              "correctAnswer": "B",
+              "explanation": "The speaker explicitly states 'No classes or pool with that one' (Flexi-Gym)."
+            },
+            {
+              "type": "Completion",
+              "question": "The 'Daytime Saver' option costs ____ pounds monthly.",
+              "correctAnswer": "25",
+              "explanation": "The 'Daytime Saver' is offered 'for 25 pounds a month'."
+            },
+            {
+              "type": "MCQ",
+              "question": "The 'Daytime Saver' membership is valid during which hours on weekdays?",
+              "options": [
+                "A. 9 AM to 5 PM.",
+                "B. 8 AM to 3 PM.",
+                "C. 9 AM to 4 PM.",
+                "D. Any time during the day."
+              ],
+              "correctAnswer": "C",
+              "explanation": "It's for access 'between 9 AM and 4 PM on weekdays only'."
+            },
+            {
+              "type": "Completion",
+              "question": "The gym offers a free ____ session for potential members.",
+              "correctAnswer": "trial",
+              "explanation": "The speaker mentions, 'we offer a free trial session.'"
+            }
+          ]
+        },
+        {
+          "sectionNumber": 2,
+          "audioTranscript": "Welcome, everyone, to the Museum of Natural History! Today, we're going to explore our fascinating new exhibition, 'Ancient Giants of the Ocean'. This exhibition, located on the ground floor, showcases some truly incredible marine creatures from prehistoric times. As we enter, you'll see a magnificent 15-meter replica of a Megalodon shark, a predator that ruled the seas millions of years ago. On your left, we have several fossil displays, including a nearly complete skeleton of an Ichthyosaur, which remarkably resembles modern-day dolphins. Further along, you'll discover interactive touchscreens providing details about their habitats and diets. The exhibition also features a short documentary film playing continuously in the small theatre at the end of the hall, lasting approximately 12 minutes. Please remember that flash photography is not permitted to protect the delicate exhibits. Our gift shop, offering souvenirs and educational books, is located next to the main entrance. Enjoy your visit to 'Ancient Giants of the Ocean'!",
+          "audioUrl": "/listening-1758480630090-69s7ow.wav",
+          "questions": [
+            {
+              "type": "Completion",
+              "question": "The new exhibition at the museum is called 'Ancient Giants of the ____'.",
+              "correctAnswer": "Ocean",
+              "explanation": "The exhibition's name is 'Ancient Giants of the Ocean'."
+            },
+            {
+              "type": "MCQ",
+              "question": "On which floor is the new exhibition located?",
+              "options": [
+                "A. The first floor.",
+                "B. The second floor.",
+                "C. The ground floor.",
+                "D. The basement."
+              ],
+              "correctAnswer": "C",
+              "explanation": "The exhibition is 'located on the ground floor'."
+            },
+            {
+              "type": "Completion",
+              "question": "The replica of the Megalodon shark is ____ meters long.",
+              "correctAnswer": "15",
+              "explanation": "The Megalodon replica is described as 'a magnificent 15-meter'."
+            },
+            {
+              "type": "Completion",
+              "question": "On the left side, visitors can see fossil displays, including a skeleton of an ____.",
+              "correctAnswer": "Ichthyosaur",
+              "explanation": "There is a 'nearly complete skeleton of an Ichthyosaur'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Which modern-day animal does the Ichthyosaur skeleton resemble?",
+              "options": [
+                "A. Whales.",
+                "B. Dolphins.",
+                "C. Turtles.",
+                "D. Crocodiles."
+              ],
+              "correctAnswer": "B",
+              "explanation": "The Ichthyosaur 'remarkably resembles modern-day dolphins'."
+            },
+            {
+              "type": "Completion",
+              "question": "Visitors can learn about habitats and diets using interactive ____.",
+              "correctAnswer": "touchscreens",
+              "explanation": "Interactive touchscreens provide details about their habitats and diets."
+            },
+            {
+              "type": "Completion",
+              "question": "A documentary film is playing continuously in the small ____.",
+              "correctAnswer": "theatre",
+              "explanation": "The film is playing 'in the small theatre at the end of the hall'."
+            },
+            {
+              "type": "Completion",
+              "question": "The documentary film lasts for approximately ____ minutes.",
+              "correctAnswer": "12",
+              "explanation": "The film is 'lasting approximately 12 minutes'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is strictly prohibited inside the exhibition area?",
+              "options": [
+                "A. Taking notes.",
+                "B. Using flash photography.",
+                "C. Talking loudly.",
+                "D. Touching any displays."
+              ],
+              "correctAnswer": "B",
+              "explanation": "The guide states, 'flash photography is not permitted'."
+            },
+            {
+              "type": "Completion",
+              "question": "The gift shop is located next to the main ____.",
+              "correctAnswer": "entrance",
+              "explanation": "The gift shop is 'next to the main entrance'."
+            }
+          ]
+        },
+        {
+          "sectionNumber": 3,
+          "audioTranscript": "Tutor: Good morning, everyone. So, let's discuss your final group project for the 'Globalisation and Society' module. Have you started thinking about topics?\nStudent A: Yes, we have. We were considering focusing on the impact of social media on political campaigns in developing countries.\nStudent B: Or perhaps the economic effects of multinational corporations in East Asia. We're still brainstorming, trying to narrow it down.\nTutor: Both interesting ideas. Student A's suggestion, the social media aspect, is quite current and offers a lot of research avenues. How do you plan to gather data for that?\nStudent A: We thought about using case studies of recent elections and perhaps some qualitative analysis of online content.\nStudent B: And maybe surveys if we can get access to participants.\nTutor: Surveys would be excellent, but can be challenging. For the economic effects topic, Student B, have you considered a specific industry or just general corporations?\nStudent B: We were leaning towards the electronics manufacturing sector, as it's very prevalent there.\nTutor: That's a good focus. Remember, for both topics, ensuring you have clear methodology is key. Also, don't forget to include a section on ethical considerations, especially if you're using surveys or engaging with sensitive political topics. A bibliography of at least 15 academic sources will also be essential.",
+          "audioUrl": "/listening-1758480658786-ttg8tz.wav",
+          "questions": [
+            {
+              "type": "Completion",
+              "question": "The group project is for the 'Globalisation and ____' module.",
+              "correctAnswer": "Society",
+              "explanation": "The module is 'Globalisation and Society'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Which topic does Student A initially suggest?",
+              "options": [
+                "A. The influence of multinational companies in East Asia.",
+                "B. The impact of social media on political campaigns.",
+                "C. The economic benefits of international trade.",
+                "D. The history of globalisation."
+              ],
+              "correctAnswer": "B",
+              "explanation": "Student A suggests 'the impact of social media on political campaigns'."
+            },
+            {
+              "type": "Completion",
+              "question": "Student A's suggested topic focuses on developing countries and ____ campaigns.",
+              "correctAnswer": "political",
+              "explanation": "The topic is 'social media on political campaigns in developing countries'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is Student B's initial alternative topic idea?",
+              "options": [
+                "A. The cultural impacts of tourism.",
+                "B. The environmental effects of industry.",
+                "C. The economic effects of multinational corporations.",
+                "D. The role of NGOs in global development."
+              ],
+              "correctAnswer": "C",
+              "explanation": "Student B suggests 'the economic effects of multinational corporations in East Asia'."
+            },
+            {
+              "type": "Completion",
+              "question": "For the social media topic, Student A plans to use case studies and qualitative analysis of ____ content.",
+              "correctAnswer": "online",
+              "explanation": "Student A mentions 'qualitative analysis of online content'."
+            },
+            {
+              "type": "Completion",
+              "question": "Student B suggests adding ____ as a data collection method.",
+              "correctAnswer": "surveys",
+              "explanation": "Student B says, 'And maybe surveys if we can get access to participants'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Which specific industry does Student B consider for their economic effects topic?",
+              "options": [
+                "A. Textile manufacturing.",
+                "B. Agricultural exports.",
+                "C. Electronics manufacturing.",
+                "D. Service industry."
+              ],
+              "correctAnswer": "C",
+              "explanation": "Student B states, 'We were leaning towards the electronics manufacturing sector'."
+            },
+            {
+              "type": "Completion",
+              "question": "The tutor emphasizes the importance of a clear ____ for both topics.",
+              "correctAnswer": "methodology",
+              "explanation": "The tutor states, 'ensuring you have clear methodology is key'."
+            },
+            {
+              "type": "Completion",
+              "question": "Students must include a section on ____ considerations in their project.",
+              "correctAnswer": "ethical",
+              "explanation": "The tutor advises, 'don't forget to include a section on ethical considerations'."
+            },
+            {
+              "type": "Completion",
+              "question": "A bibliography of at least ____ academic sources is required.",
+              "correctAnswer": "15",
+              "explanation": "The tutor mentions, 'A bibliography of at least 15 academic sources will also be essential'."
+            }
+          ]
+        },
+        {
+          "sectionNumber": 4,
+          "audioTranscript": "Good morning, everyone. Today, we're going to delve into the fascinating world of biomimicry. Essentially, biomimicry is an approach to innovation that seeks sustainable solutions to human challenges by emulating nature's time-tested patterns and strategies. It's not just about copying nature, but learning from it. Take, for instance, the invention of Velcro. Swiss engineer George de Mestral noticed burrs sticking to his dog's fur after a walk. Under a microscope, he saw tiny hooks that efficiently latched onto loops. This observation led to the design of a revolutionary fastening system. Another example is the Japanese bullet train. Engineers were struggling with noise pollution caused by the train's entry into tunnels. The solution came from studying the Kingfisher bird's beak, which allows it to dive into water with minimal splash. The redesigned nose of the train mimicked this shape, drastically reducing noise and improving efficiency. So, biomimicry is about observing and applying natural designs, leading to more sustainable and efficient technologies. It's a powerful tool for architects, engineers, and designers alike.",
+          "audioUrl": "/listening-1758480685014-xq3lwi.wav",
+          "questions": [
+            {
+              "type": "MCQ",
+              "question": "What is the main topic of today's lecture?",
+              "options": [
+                "A. The history of invention.",
+                "B. Sustainable engineering practices.",
+                "C. The concept of biomimicry.",
+                "D. Animal behaviour in nature."
+              ],
+              "correctAnswer": "C",
+              "explanation": "The lecture explicitly states, 'Today, we're going to delve into the fascinating world of biomimicry.'"
+            },
+            {
+              "type": "Completion",
+              "question": "Biomimicry is an approach to ____ that seeks sustainable solutions.",
+              "correctAnswer": "innovation",
+              "explanation": "Biomimicry is an 'approach to innovation that seeks sustainable solutions'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What does biomimicry NOT primarily focus on?",
+              "options": [
+                "A. Emulating nature's patterns.",
+                "B. Learning from natural strategies.",
+                "C. Directly copying nature without modification.",
+                "D. Solving human challenges sustainably."
+              ],
+              "correctAnswer": "C",
+              "explanation": "The speaker clarifies, 'It's not just about copying nature, but learning from it.'"
+            },
+            {
+              "type": "Completion",
+              "question": "The invention of Velcro was inspired by observing ____ sticking to a dog's fur.",
+              "correctAnswer": "burrs",
+              "explanation": "George de Mestral 'noticed burrs sticking to his dog's fur'."
+            },
+            {
+              "type": "Completion",
+              "question": "The inventor of Velcro was a Swiss ____.",
+              "correctAnswer": "engineer",
+              "explanation": "He is referred to as 'Swiss engineer George de Mestral'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What feature of the burrs did the inventor observe under a microscope?",
+              "options": [
+                "A. Tiny hooks.",
+                "B. Smooth surfaces.",
+                "C. Sticky sap.",
+                "D. Flexible stems."
+              ],
+              "correctAnswer": "A",
+              "explanation": "Under a microscope, 'he saw tiny hooks'."
+            },
+            {
+              "type": "Completion",
+              "question": "Engineers redesigned the Japanese bullet train's nose to reduce ____ pollution.",
+              "correctAnswer": "noise",
+              "explanation": "Engineers were 'struggling with noise pollution caused by the train's entry into tunnels'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Which bird's beak inspired the design of the bullet train's nose?",
+              "options": [
+                "A. Eagle.",
+                "B. Pelican.",
+                "C. Kingfisher.",
+                "D. Hummingbird."
+              ],
+              "correctAnswer": "C",
+              "explanation": "The solution came from studying the Kingfisher bird's beak."
+            },
+            {
+              "type": "Completion",
+              "question": "The redesigned train nose helped reduce noise and improve ____.",
+              "correctAnswer": "efficiency",
+              "explanation": "It 'drastically reducing noise and improving efficiency'."
+            },
+            {
+              "type": "Completion",
+              "question": "Biomimicry is a powerful tool for architects, engineers, and ____.",
+              "correctAnswer": "designers",
+              "explanation": "It's a powerful tool for architects, engineers, and designers alike."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "sections": [
+        {
+          "sectionNumber": 1,
+          "audioTranscript": "A: Hello, welcome to City Fitness. How can I help you today?\nB: Hi there. I'm interested in joining the gym. Could you tell me about your membership options?\nA: Certainly. We have a few plans. Our 'Basic Access' membership costs fifty dollars a month, and it gives you full access to all equipment and group classes. If you're looking for more, our 'Premium Plus' plan is eighty dollars monthly, which includes everything in Basic Access, plus personal training sessions and access to our sauna and spa.\nB: Eighty dollars sounds a bit much. What about the Basic Access? Does it include spinning classes?\nA: Yes, all group classes are included. We have spinning, yoga, and circuit training. Our facilities are open from 6 AM to 10 PM on weekdays, and from 8 AM to 6 PM on weekends.\nB: Okay, that's useful. And do you offer any discounts?\nA: We do. Students get a 15% discount on any plan. You just need to show a valid student ID. To sign up, we'll need a form of ID and your bank details. We can get you started right away.\nB: Great, I'll bring my ID tomorrow morning then. Thanks for the information.\nA: You're welcome! We look forward to seeing you.",
+          "audioUrl": "/listening-1758480746188-uonet2.wav",
+          "questions": [
+            {
+              "type": "Completion",
+              "question": "The name of the gym is City ________.",
+              "correctAnswer": "Fitness",
+              "explanation": "The speaker greets the customer with 'Hello, welcome to City Fitness.'"
+            },
+            {
+              "type": "MCQ",
+              "question": "What is included in the 'Basic Access' membership?",
+              "options": [
+                "A. Equipment access only",
+                "B. Equipment and personal training",
+                "C. Equipment and group classes",
+                "D. Equipment, group classes, and sauna",
+                "E. Sauna and spa"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The 'Basic Access' membership includes 'full access to all equipment and group classes'."
+            },
+            {
+              "type": "Completion",
+              "question": "The 'Basic Access' membership costs ________ dollars a month.",
+              "correctAnswer": "fifty",
+              "explanation": "The speaker states, 'Our 'Basic Access' membership costs fifty dollars a month.'"
+            },
+            {
+              "type": "MCQ",
+              "question": "What additional services does the 'Premium Plus' plan offer compared to 'Basic Access'?",
+              "options": [
+                "A. Only personal training sessions",
+                "B. Only access to the sauna and spa",
+                "C. Personal training and sauna/spa access",
+                "D. Extended opening hours",
+                "E. Additional group classes"
+              ],
+              "correctAnswer": "C",
+              "explanation": "'Premium Plus' includes 'personal training sessions and access to our sauna and spa' in addition to 'Basic Access' features."
+            },
+            {
+              "type": "Completion",
+              "question": "On weekends, the gym is open until ________ PM.",
+              "correctAnswer": "6",
+              "explanation": "The facilities are open 'from 8 AM to 6 PM on weekends'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Which of these classes is NOT specifically mentioned as a group class?",
+              "options": [
+                "A. Spinning",
+                "B. Yoga",
+                "C. Zumba",
+                "D. Circuit training",
+                "E. All mentioned"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The speaker lists 'spinning, yoga, and circuit training' but does not mention Zumba."
+            },
+            {
+              "type": "Completion",
+              "question": "Students receive a ________% discount.",
+              "correctAnswer": "15",
+              "explanation": "The speaker says, 'Students get a 15% discount on any plan.'"
+            },
+            {
+              "type": "MCQ",
+              "question": "What is required to prove student eligibility for the discount?",
+              "options": [
+                "A. A letter from their university",
+                "B. A valid student ID",
+                "C. Their class schedule",
+                "D. Proof of enrollment",
+                "E. A parent signature"
+              ],
+              "correctAnswer": "B",
+              "explanation": "To get the discount, students 'just need to show a valid student ID'."
+            },
+            {
+              "type": "Completion",
+              "question": "To sign up, prospective members need a form of ID and their ________ details.",
+              "correctAnswer": "bank",
+              "explanation": "To sign up, 'we'll need a form of ID and your bank details'."
+            },
+            {
+              "type": "MCQ",
+              "question": "When does the customer plan to return to sign up?",
+              "options": [
+                "A. Later today",
+                "B. Tomorrow morning",
+                "C. Next week",
+                "D. This afternoon",
+                "E. In a few days"
+              ],
+              "correctAnswer": "B",
+              "explanation": "The customer says, 'Great, I'll bring my ID tomorrow morning then.'"
+            }
+          ]
+        },
+        {
+          "sectionNumber": 2,
+          "audioTranscript": "Welcome everyone to the Grand Central Museum! My name is Sarah, and I'll be your guide today. Before we begin our main tour, which starts in about fifteen minutes, I’d like to give you a brief overview of what you can expect. This museum is one of the oldest in the city, established in 1898. We have three main floors dedicated to different eras. On the ground floor, you'll find our ancient civilizations exhibit, featuring artifacts from Egypt and Mesopotamia. Our most popular display, the dinosaur fossil collection, is actually located on the first floor. And finally, the second floor houses our modern art gallery. We also have a temporary exhibit on marine life photography currently running on the ground floor, near the main entrance. You'll find the museum shop and café on the lower ground floor. Please don't touch any of the exhibits, and enjoy your visit!",
+          "audioUrl": "/listening-1758480768426-ognys7.wav",
+          "questions": [
+            {
+              "type": "Completion",
+              "question": "The name of the museum is the Grand Central ________.",
+              "correctAnswer": "Museum",
+              "explanation": "The speaker welcomes visitors to 'the Grand Central Museum'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is the guide's name?",
+              "options": [
+                "A. Sandra",
+                "B. Sarah",
+                "C. Susan",
+                "D. Samantha",
+                "E. Sally"
+              ],
+              "correctAnswer": "B",
+              "explanation": "The guide introduces herself, 'My name is Sarah'."
+            },
+            {
+              "type": "Completion",
+              "question": "The museum was established in the year ________.",
+              "correctAnswer": "1898",
+              "explanation": "The speaker states the museum was 'established in 1898'."
+            },
+            {
+              "type": "MCQ",
+              "question": "How many main floors are dedicated to different eras?",
+              "options": [
+                "A. Two",
+                "B. Three",
+                "C. Four",
+                "D. Five",
+                "E. Six"
+              ],
+              "correctAnswer": "B",
+              "explanation": "The guide mentions, 'We have three main floors dedicated to different eras.'"
+            },
+            {
+              "type": "Completion",
+              "question": "The ancient civilizations exhibit is located on the ________ floor.",
+              "correctAnswer": "ground",
+              "explanation": "The speaker specifies, 'On the ground floor, you'll find our ancient civilizations exhibit'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Which exhibit is described as the 'most popular display'?",
+              "options": [
+                "A. Ancient civilizations",
+                "B. Modern art gallery",
+                "C. Dinosaur fossil collection",
+                "D. Marine life photography",
+                "E. Egyptian artifacts"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The guide states, 'Our most popular display, the dinosaur fossil collection, is actually located on the first floor'."
+            },
+            {
+              "type": "Completion",
+              "question": "The temporary exhibit is about marine life ________.",
+              "correctAnswer": "photography",
+              "explanation": "The guide mentions, 'a temporary exhibit on marine life photography'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Where is the modern art gallery located?",
+              "options": [
+                "A. Ground floor",
+                "B. First floor",
+                "C. Second floor",
+                "D. Lower ground floor",
+                "E. Near the main entrance"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The guide says, 'the second floor houses our modern art gallery'."
+            },
+            {
+              "type": "Completion",
+              "question": "The museum shop is located on the lower ________ floor.",
+              "correctAnswer": "ground",
+              "explanation": "The museum shop and café are 'on the lower ground floor'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is the main instruction given to visitors about the exhibits?",
+              "options": [
+                "A. Take photos",
+                "B. Keep quiet",
+                "C. Do not touch",
+                "D. Follow the arrows",
+                "E. Ask questions"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The guide concludes with, 'Please don't touch any of the exhibits'."
+            }
+          ]
+        },
+        {
+          "sectionNumber": 3,
+          "audioTranscript": "Tutor: So, Student A and Student B, let's discuss your upcoming research project. How are you progressing with your topic selection?\nStudent A: Hi Professor. We've decided to focus on the impact of climate change on coastal communities, specifically looking at adaptation strategies.\nStudent B: Yes, we found a lot of interesting data on sea level rise and its socio-economic effects. We're a bit stuck on the methodology, though.\nTutor: That's an excellent topic, very relevant. For methodology, have you considered a case study approach? It would allow for in-depth analysis of specific communities. Perhaps a comparative study between two different coastal regions?\nStudent A: A comparative case study sounds good. We were thinking of quantitative data initially, but qualitative interviews with residents could add so much depth.\nStudent B: I agree. We could combine both. For our literature review, I found a journal called 'Environmental Perspectives' which has some relevant articles.\nTutor: 'Environmental Perspectives' is a great resource. Make sure you also check out 'Coastal Dynamics Quarterly'. Your initial proposal is due by next Friday, so aim to have your chosen methodology outlined clearly, with at least two potential case study locations. And remember to properly cite all your sources.",
+          "audioUrl": "/listening-1758480797419-vykof4.wav",
+          "questions": [
+            {
+              "type": "MCQ",
+              "question": "What is the main focus of Student A and Student B's research project?",
+              "options": [
+                "A. The history of coastal communities",
+                "B. Economic development in coastal areas",
+                "C. Climate change impact on coastal communities",
+                "D. Marine biodiversity conservation",
+                "E. Urban planning in coastal cities"
+              ],
+              "correctAnswer": "C",
+              "explanation": "Student A states, 'We've decided to focus on the impact of climate change on coastal communities'."
+            },
+            {
+              "type": "Completion",
+              "question": "Student B mentions that they found data on sea level rise and its ________ effects.",
+              "correctAnswer": "socio-economic",
+              "explanation": "Student B says, 'We found a lot of interesting data on sea level rise and its socio-economic effects'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What are the students 'a bit stuck on'?",
+              "options": [
+                "A. Finding a topic",
+                "B. Collecting data",
+                "C. Deciding on the methodology",
+                "D. Writing the introduction",
+                "E. Accessing academic journals"
+              ],
+              "correctAnswer": "C",
+              "explanation": "Student B admits, 'We're a bit stuck on the methodology, though'."
+            },
+            {
+              "type": "Completion",
+              "question": "The tutor suggests using a ________ study approach for their methodology.",
+              "correctAnswer": "case",
+              "explanation": "The tutor asks, 'have you considered a case study approach?'"
+            },
+            {
+              "type": "MCQ",
+              "question": "Student A believes that 'qualitative interviews with residents' would add what to their research?",
+              "options": [
+                "A. More quantitative data",
+                "B. Financial information",
+                "C. Depth",
+                "D. Statistical analysis",
+                "E. Geographical context"
+              ],
+              "correctAnswer": "C",
+              "explanation": "Student A suggests 'qualitative interviews with residents could add so much depth'."
+            },
+            {
+              "type": "Completion",
+              "question": "Student B found relevant articles in a journal called 'Environmental ________'.",
+              "correctAnswer": "Perspectives",
+              "explanation": "Student B says, 'I found a journal called 'Environmental Perspectives''."
+            },
+            {
+              "type": "MCQ",
+              "question": "What additional journal does the tutor recommend?",
+              "options": [
+                "A. 'Oceanography Today'",
+                "B. 'Climate Change Review'",
+                "C. 'Coastal Dynamics Quarterly'",
+                "D. 'Global Environmental Studies'",
+                "E. 'Marine Biology Journal'"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The tutor recommends, 'make sure you also check out 'Coastal Dynamics Quarterly''."
+            },
+            {
+              "type": "Completion",
+              "question": "The initial proposal is due by next ________.",
+              "correctAnswer": "Friday",
+              "explanation": "The tutor states, 'Your initial proposal is due by next Friday'."
+            },
+            {
+              "type": "MCQ",
+              "question": "How many potential case study locations should the students aim to outline?",
+              "options": [
+                "A. At least one",
+                "B. Exactly two",
+                "C. At least two",
+                "D. Three or more",
+                "E. No specific number"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The tutor advises, 'aim to have your chosen methodology outlined clearly, with at least two potential case study locations'."
+            },
+            {
+              "type": "Completion",
+              "question": "The tutor reminds the students to properly ________ all their sources.",
+              "correctAnswer": "cite",
+              "explanation": "The tutor concludes with, 'And remember to properly cite all your sources'."
+            }
+          ]
+        },
+        {
+          "sectionNumber": 4,
+          "audioTranscript": "Good morning, everyone. Today, we'll delve into the fascinating world of renewable energy. For decades, our planet has relied heavily on fossil fuels, but the imperative for sustainable alternatives has never been clearer. Renewable energy sources – like solar, wind, and hydropower – harness natural processes that replenish constantly. The global shift towards these sources is driven by concerns over climate change and energy security. Solar power, for example, has seen remarkable growth. In 2020, it accounted for over 3% of global electricity generation, a figure projected to rise significantly. Wind energy, another prominent player, faces challenges like intermittency, meaning it's not always available. This necessitates robust energy storage solutions, such as battery technology or pumped-hydro storage. Geothermal energy, which taps into the Earth's internal heat, is particularly promising in volcanically active regions. Hydropower remains a major contributor, especially in countries with abundant rivers, and is often combined with other sources for grid stability. While nuclear energy is carbon-free, it presents its own set of unique safety and waste disposal challenges. The key to wider adoption of renewables lies in improving efficiency and reducing infrastructure costs. Our future energy landscape will undoubtedly be a diverse mix, balancing these various technologies.",
+          "audioUrl": "/listening-1758480833685-0cw6oo.wav",
+          "questions": [
+            {
+              "type": "MCQ",
+              "question": "What has the planet relied heavily on for decades?",
+              "options": [
+                "A. Renewable energy",
+                "B. Nuclear power",
+                "C. Fossil fuels",
+                "D. Hydropower",
+                "E. Solar energy"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The lecturer states, 'For decades, our planet has relied heavily on fossil fuels'."
+            },
+            {
+              "type": "Completion",
+              "question": "The global shift towards renewable sources is driven by climate change and energy ________.",
+              "correctAnswer": "security",
+              "explanation": "The shift is 'driven by concerns over climate change and energy security'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What percentage of global electricity generation did solar power account for in 2020?",
+              "options": [
+                "A. Less than 1%",
+                "B. Exactly 2%",
+                "C. Over 3%",
+                "D. Around 5%",
+                "E. More than 10%"
+              ],
+              "correctAnswer": "C",
+              "explanation": "The lecture notes, 'In 2020, it accounted for over 3% of global electricity generation'."
+            },
+            {
+              "type": "Completion",
+              "question": "Wind energy faces challenges like ________, meaning it's not always available.",
+              "correctAnswer": "intermittency",
+              "explanation": "Wind energy 'faces challenges like intermittency, meaning it's not always available'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What are robust energy storage solutions needed for?",
+              "options": [
+                "A. Reducing infrastructure costs",
+                "B. Managing the intermittency of wind energy",
+                "C. Increasing solar panel efficiency",
+                "D. Disposing of nuclear waste",
+                "E. Powering volcanically active regions"
+              ],
+              "correctAnswer": "B",
+              "explanation": "Robust energy storage solutions are needed because wind energy faces 'intermittency'."
+            },
+            {
+              "type": "Completion",
+              "question": "Geothermal energy is particularly promising in ________ active regions.",
+              "correctAnswer": "volcanically",
+              "explanation": "Geothermal energy 'is particularly promising in volcanically active regions'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is hydropower often combined with for grid stability?",
+              "options": [
+                "A. Geothermal energy",
+                "B. Solar power",
+                "C. Other sources",
+                "D. Fossil fuels",
+                "E. Nuclear energy"
+              ],
+              "correctAnswer": "C",
+              "explanation": "Hydropower 'is often combined with other sources for grid stability'."
+            },
+            {
+              "type": "Completion",
+              "question": "Nuclear energy presents safety and waste ________ challenges.",
+              "correctAnswer": "disposal",
+              "explanation": "Nuclear energy 'presents its own set of unique safety and waste disposal challenges'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What two factors are key to wider adoption of renewables?",
+              "options": [
+                "A. Government subsidies and public acceptance",
+                "B. Improving efficiency and reducing infrastructure costs",
+                "C. International agreements and new discoveries",
+                "D. Increased production and lower tariffs",
+                "E. Better weather forecasting and grid modernization"
+              ],
+              "correctAnswer": "B",
+              "explanation": "The lecturer states, 'The key to wider adoption of renewables lies in improving efficiency and reducing infrastructure costs'."
+            },
+            {
+              "type": "Completion",
+              "question": "The future energy landscape will be a ________ mix of technologies.",
+              "correctAnswer": "diverse",
+              "explanation": "The lecturer concludes, 'Our future energy landscape will undoubtedly be a diverse mix'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

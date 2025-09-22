@@ -1,0 +1,50 @@
+{
+  "task1": {
+    "taskPrompt": "The global trend towards urbanization continues rapidly, with more people moving from rural areas to cities than ever before. Describe the social and economic implications of this development for both individuals and communities, and give your opinion on whether the benefits outweigh the drawbacks.",
+    "wordLimit": "150 words minimum"
+  },
+  "task2": {
+    "taskPrompt": "In many countries, traditional skills and crafts are disappearing due to the rise of modern technology and globalization. Some people believe that governments should invest more in preserving these skills, while others argue that it is more important to focus on developing modern industries. Discuss both these views and give your own opinion.",
+    "wordLimit": "250 words minimum"
+  },
+  "evaluationCriteria": [
+    "Task Response",
+    "Coherence and Cohesion",
+    "Lexical Resource",
+    "Grammatical Range and Accuracy"
+  ],
+  "_history": [
+    {
+      "task1": {
+        "taskPrompt": "The chart below shows the average daily time (in minutes) spent on different types of media (TV, internet, newspapers, radio) by adults in Country X in 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant. In your opinion, what is the most significant change shown, and what could be a possible reason for this change?",
+        "wordLimit": "150 words minimum"
+      },
+      "task2": {
+        "taskPrompt": "Some people believe that it is more important for a country to invest in space exploration than in addressing pressing social issues like poverty and hunger on Earth.\n\nTo what extent do you agree or disagree with this statement? Give reasons for your answer and include any relevant examples from your own knowledge or experience.",
+        "wordLimit": "250 words minimum"
+      },
+      "evaluationCriteria": [
+        "Task Response",
+        "Coherence and Cohesion",
+        "Lexical Resource",
+        "Grammatical Range and Accuracy"
+      ]
+    },
+    {
+      "task1": {
+        "taskPrompt": "The global trend towards urbanization continues rapidly, with more people moving from rural areas to cities than ever before. Describe the social and economic implications of this development for both individuals and communities, and give your opinion on whether the benefits outweigh the drawbacks.",
+        "wordLimit": "150 words minimum"
+      },
+      "task2": {
+        "taskPrompt": "In many countries, traditional skills and crafts are disappearing due to the rise of modern technology and globalization. Some people believe that governments should invest more in preserving these skills, while others argue that it is more important to focus on developing modern industries. Discuss both these views and give your own opinion.",
+        "wordLimit": "250 words minimum"
+      },
+      "evaluationCriteria": [
+        "Task Response",
+        "Coherence and Cohesion",
+        "Lexical Resource",
+        "Grammatical Range and Accuracy"
+      ]
+    }
+  ]
+}

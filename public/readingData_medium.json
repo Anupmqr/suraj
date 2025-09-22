@@ -1,0 +1,1478 @@
+{
+  "passages": [
+    {
+      "passageTitle": "The Sweet History of Cacao: From Ancient Ritual to Global Commodity",
+      "passageText": "A. Chocolate, in its myriad forms, is a universal indulgence, enjoyed by billions across the globe. Yet, few consumers are aware of the incredible journey of this beloved treat, originating not in a Swiss factory or Belgian patisserie, but deep within the rainforests of ancient Mesoamerica. For millennia, the cacao bean was revered not as a confectionary ingredient, but as a sacred component of religious rituals, an indicator of status, and even a form of currency. Its story is one of profound cultural significance, agricultural innovation, and eventually, global economic transformation.\n\nB. The earliest evidence of cacao processing points to the Olmec civilization (1500 BC - 400 BC) in southern Mexico. Archaeological findings show residues of theobromine in pottery vessels, suggesting the Olmecs fermented, roasted, and ground cacao beans to create a bitter, frothy beverage. This early concoction was likely consumed during religious ceremonies and by elite members, establishing cacao as an item of prestige. Subsequently, the Mayan civilization (250 AD - 900 AD) further integrated cacao, considering trees divine and beans a gift from the gods. Cacao was a potent symbol of life, used in marriage and funerary rites. Mayan rulers consumed spiced cacao beverages in elaborate rituals, and importantly, cacao beans functioned as a primary medium of exchange, serving as currency for goods and taxes. This dual role underscores cacao's profound economic and symbolic power.\n\nC. The Aztec empire (14th-16th centuries) inherited and intensified this reverence. Though not cultivating cacao extensively, they acquired vast quantities through tribute and trade. Emperor Montezuma II reportedly consumed copious amounts of ‘xocolatl’ – a cold, unsweetened, bitter drink often spiced with chili and vanilla, believed to confer wisdom and energy. Cacao beans were vital currency, used to purchase goods and pay soldiers. Its consumption was largely restricted to the nobility, warriors, and merchants, reinforcing its elite status and making it an integral part of the imperial power structure.\n\nD. The arrival of Europeans marked a pivotal turning point. Christopher Columbus briefly encountered cacao beans in 1502, but it was Hernán Cortés who, after observing Montezuma's reverence, introduced cacao to the Old World in the early 16th century. Initially, the bitter taste did not appeal to the Spanish palate. However, with the addition of sugar, honey, and spices like cinnamon, the beverage transformed into a sweet, hot drink, quickly gaining favor among the Spanish aristocracy. For decades, Spain maintained a monopoly, cultivating cacao in colonies and controlling its export, keeping the 'secret of chocolate' largely to themselves.\n\nE. The Spanish monopoly eventually broke in the 17th century, leading to chocolate's spread across Europe via Jesuit missionaries and royal intermarriages. It first appeared in monasteries, where recipes were experimented with, and in royal courts, becoming a fashionable, albeit expensive, drink. Chocolate cafes emerged in major cities, popularizing it among the wealthy. The 18th-century introduction of milk, often attributed to Hans Sloane, made it smoother and more palatable, paving the way for modern chocolate.\n\nF. The 19th century brought industrialization. In 1828, Dutch chemist Coenraad Johannes van Houten invented the cocoa press, separating cocoa butter from beans, producing fine cocoa powder and concentrated cocoa butter. This innovation dramatically reduced costs and facilitated solid chocolate production. In 1847, J.S. Fry & Sons created the first edible chocolate bar. These breakthroughs transformed chocolate from a labor-intensive beverage into a mass-produced confectionery. Switzerland became a hub for innovation, with companies like Lindt and Nestlé refining techniques like conching and adding milk powder to create milk chocolate.\n\nG. Today, chocolate is a global commodity, yet the industry faces significant ethical and sustainability challenges. Issues such as child labor, deforestation, and poverty among cacao farmers in West Africa draw scrutiny. Fair trade initiatives and sustainable sourcing programs aim to address these, promoting equitable practices and environmental stewardship. Consumers are increasingly demanding ethically produced and single-origin varieties. Despite its tumultuous history and ongoing challenges, cacao's allure remains undiminished. Scientific research explores dark chocolate's health benefits, particularly its antioxidant properties. From ancient ritual to mass-produced treat, cacao's journey is a testament to its enduring cultural and economic power.",
+      "questions": [
+        {
+          "type": "MatchingHeadings",
+          "question": "Which paragraph contains the following information? [MatchingHeadings] Paragraph B",
+          "options": [
+            "i. Early European adoption and the breakdown of a monopoly",
+            "ii. A shared history of cultural and economic significance in Mesoamerica",
+            "iii. The industrial revolution and the creation of solid chocolate",
+            "iv. Cacao's initial encounter with Europeans and its sweet evolution",
+            "v. Modern ethical dilemmas and future prospects",
+            "vi. The Olmec and Mayan origins of cacao consumption",
+            "vii. The Aztec empire's strict control and high regard for cacao"
+          ],
+          "answer": "vi",
+          "rationale": "Paragraph B details the Olmecs' and Mayans' early use and integration of cacao into their societies."
+        },
+        {
+          "type": "MatchingHeadings",
+          "question": "Which paragraph contains the following information? [MatchingHeadings] Paragraph C",
+          "options": [
+            "i. Early European adoption and the breakdown of a monopoly",
+            "ii. A shared history of cultural and economic significance in Mesoamerica",
+            "iii. The industrial revolution and the creation of solid chocolate",
+            "iv. Cacao's initial encounter with Europeans and its sweet evolution",
+            "v. Modern ethical dilemmas and future prospects",
+            "vi. The Olmec and Mayan origins of cacao consumption",
+            "vii. The Aztec empire's strict control and high regard for cacao"
+          ],
+          "answer": "vii",
+          "rationale": "Paragraph C focuses on the Aztec empire's control over cacao and its elite consumption."
+        },
+        {
+          "type": "MatchingHeadings",
+          "question": "Which paragraph contains the following information? [MatchingHeadings] Paragraph D",
+          "options": [
+            "i. Early European adoption and the breakdown of a monopoly",
+            "ii. A shared history of cultural and economic significance in Mesoamerica",
+            "iii. The industrial revolution and the creation of solid chocolate",
+            "iv. Cacao's initial encounter with Europeans and its sweet evolution",
+            "v. Modern ethical dilemmas and future prospects",
+            "vi. The Olmec and Mayan origins of cacao consumption",
+            "vii. The Aztec empire's strict control and high regard for cacao"
+          ],
+          "answer": "iv",
+          "rationale": "Paragraph D describes Cortés introducing cacao to Spain and its transformation with sugar."
+        },
+        {
+          "type": "MatchingHeadings",
+          "question": "Which paragraph contains the following information? [MatchingHeadings] Paragraph E",
+          "options": [
+            "i. Early European adoption and the breakdown of a monopoly",
+            "ii. A shared history of cultural and economic significance in Mesoamerica",
+            "iii. The industrial revolution and the creation of solid chocolate",
+            "iv. Cacao's initial encounter with Europeans and its sweet evolution",
+            "v. Modern ethical dilemmas and future prospects",
+            "vi. The Olmec and Mayan origins of cacao consumption",
+            "vii. The Aztec empire's strict control and high regard for cacao"
+          ],
+          "answer": "i",
+          "rationale": "Paragraph E details the spread of chocolate beyond Spain and the end of its monopoly."
+        },
+        {
+          "type": "MatchingHeadings",
+          "question": "Which paragraph contains the following information? [MatchingHeadings] Paragraph F",
+          "options": [
+            "i. Early European adoption and the breakdown of a monopoly",
+            "ii. A shared history of cultural and economic significance in Mesoamerica",
+            "iii. The industrial revolution and the creation of solid chocolate",
+            "iv. Cacao's initial encounter with Europeans and its sweet evolution",
+            "v. Modern ethical dilemmas and future prospects",
+            "vi. The Olmec and Mayan origins of cacao consumption",
+            "vii. The Aztec empire's strict control and high regard for cacao"
+          ],
+          "answer": "iii",
+          "rationale": "Paragraph F describes the invention of the cocoa press and the first edible chocolate bar."
+        },
+        {
+          "type": "TFNG",
+          "question": "The first Europeans to encounter cacao beans fully understood their cultural importance. [TFNG]",
+          "answer": "False",
+          "rationale": "Columbus 'failed to recognize their significance' (Paragraph D)."
+        },
+        {
+          "type": "TFNG",
+          "question": "The Aztec empire grew most of its cacao supply within its capital city. [TFNG]",
+          "answer": "False",
+          "rationale": "Aztecs did not cultivate cacao extensively in Tenochtitlan due to climate (Paragraph C)."
+        },
+        {
+          "type": "TFNG",
+          "question": "The invention of the cocoa press made chocolate production more expensive. [TFNG]",
+          "answer": "False",
+          "rationale": "The cocoa press 'dramatically reduced the cost of chocolate production' (Paragraph F)."
+        },
+        {
+          "type": "TFNG",
+          "question": "Hans Sloane is widely credited with the invention of the first edible chocolate bar. [TFNG]",
+          "answer": "Not Given",
+          "rationale": "Sloane is linked to milk (Paragraph E), but J.S. Fry & Sons made the first bar (Paragraph F)."
+        },
+        {
+          "type": "SentenceCompletion",
+          "question": "The Olmec civilization first processed cacao beans into a bitter, _______________ beverage. [SentenceCompletion]",
+          "answer": "frothy",
+          "rationale": "Paragraph B states the Olmecs created 'a bitter, frothy beverage'."
+        },
+        {
+          "type": "SentenceCompletion",
+          "question": "Mayan rulers and priests often flavored their cacao beverages with chili peppers, vanilla, or _______________. [SentenceCompletion]",
+          "answer": "honey",
+          "rationale": "Paragraph B mentions Mayan rulers consuming cacao flavored with 'chili peppers, vanilla, or honey'."
+        },
+        {
+          "type": "SentenceCompletion",
+          "question": "The Spanish initially found the taste of cacao unappealing until _______________ and other ingredients were added. [SentenceCompletion]",
+          "answer": "sugar",
+          "rationale": "Paragraph D states, 'with the addition of sugar, honey, and later spices... the beverage was transformed'."
+        },
+        {
+          "type": "SentenceCompletion",
+          "question": "Switzerland became a major center for chocolate _______________ in the 19th century. [SentenceCompletion]",
+          "answer": "innovation",
+          "rationale": "Paragraph F states, 'Switzerland... became a hub for chocolate innovation'."
+        }
+      ]
+    },
+    {
+      "passageTitle": "Dimming the Stars: The Ecological Impact of Artificial Light at Night",
+      "passageText": "A. From ancient campfires to modern LED cityscapes, artificial light has long been a defining feature of human civilization. However, the proliferation of artificial light at night (ALAN) has dramatically altered natural light cycles across the globe, creating what scientists refer to as \"light pollution.\" This phenomenon, often overlooked in environmental discussions, poses a significant and growing threat to biodiversity, ecosystem health, and even human well-being. Far from being a benign byproduct of progress, the constant glow of human activity is profoundly reshaping the natural world, impacting everything from the smallest insects to migratory birds and marine ecosystems.\n\nB. Light pollution encompasses several distinct forms. \"Skyglow\" is the diffuse illumination of the night sky over populated areas, reducing stellar visibility and extending for hundreds of kilometers. \"Glare\" refers to excessive brightness causing visual discomfort. \"Light trespass\" occurs when unwanted light spills into unintended areas, such as natural habitats. These forms collectively disrupt natural patterns of darkness, creating ecological traps and modifying essential behaviors of nocturnal and crepuscular species, which rely on darkness for navigation, foraging, and reproduction.\n\nC. Nocturnal animals are particularly vulnerable. Migratory birds use celestial cues for navigation; ALAN, especially skyglow, can disorient them, leading to collisions, exhaustion, and delayed migrations. Insect populations are severely affected, with many nocturnal insects fatally attracted to artificial lights, often circling until they die from exhaustion or become easy prey. This \"fatal attraction\" significantly impacts insect populations, vital pollinators and a crucial food source, disrupting entire food webs and leading to alarming declines in insect biomass in areas with high light pollution.\n\nD. The marine environment is equally impacted. Coastal lighting severely affects sea turtle hatchlings, which instinctively navigate towards the brightest horizon (naturally the moonlit ocean). Artificial beach lighting lures them inland, where they face predators, dehydration, or road traffic, drastically reducing survival. Coral reefs, sensitive ecosystems, rely on lunar cycles for spawning. ALAN can interfere with these cues, potentially desynchronizing mass spawning events and impairing reproductive success, thus threatening these vital underwater habitats.\n\nE. Even flora, traditionally thought less susceptible, experiences disruption. Plants rely on day-night cycles (photoperiodism) to regulate key processes like flowering, dormancy, and leaf shedding. Persistent ALAN can trick trees into extending their growing season, delaying leaf fall and making them more susceptible to frost. It can also alter flowering times, potentially disrupting pollinator relationships if plants flower when their insect partners are not active or are disoriented by light.\n\nF. Beyond wildlife, human health is also at risk. The human circadian rhythm is highly sensitive to light. Exposure to ALAN, particularly blue-rich light from modern LEDs, suppresses melatonin production, a hormone essential for sleep. This disruption can lead to sleep disorders and has been linked to increased risks of obesity, diabetes, depression, and certain cancers. The focus on energy efficiency in lighting often overlooks the biological impact of light spectrum and intensity on human and animal physiology.\n\nG. The cumulative effects of ALAN ripple through entire ecosystems. Disruptions to nocturnal insect populations can cascade through food webs, affecting insectivorous birds and bats. Modified predator-prey dynamics can emerge, with predators gaining an advantage from illuminated environments, increasing predation on light-disoriented prey. ALAN can also fragment habitats by creating barriers for light-averse species, limiting movement and reducing genetic exchange. The loss of truly dark environments thus undermines the resilience and stability of complex ecological communities.\n\nH. Addressing light pollution requires a multi-faceted approach. Shielding light fixtures to direct light downwards is crucial. Dimming lights during off-peak hours or using motion sensors can reduce unnecessary illumination. Employing warmer color temperatures of light (less blue) is less disruptive to wildlife and human sleep. The establishment of \"Dark Sky Reserves\" and public awareness campaigns are vital to promote responsible outdoor lighting practices and preserve pristine nocturnal environments. Striking a balance between necessary illumination and ecological preservation requires thoughtful urban planning, innovative lighting technologies, and strong policy frameworks.",
+      "questions": [
+        {
+          "type": "MCQ",
+          "question": "What is the primary focus of the passage regarding artificial light at night (ALAN)? [MCQ]",
+          "options": [
+            "A. Its role in enhancing urban safety and convenience.",
+            "B. Its economic benefits for energy companies.",
+            "C. Its detrimental impact on natural environments and living organisms.",
+            "D. Its technological evolution from ancient campfires to LEDs."
+          ],
+          "answer": "C",
+          "rationale": "The passage repeatedly highlights ALAN's 'significant and growing threat to biodiversity, ecosystem health' (Para A)."
+        },
+        {
+          "type": "MCQ",
+          "question": "Which type of light pollution is described as the diffuse illumination of the night sky over populated areas? [MCQ]",
+          "options": [
+            "A. Glare",
+            "B. Light trespass",
+            "C. Skyglow",
+            "D. Luminescence"
+          ],
+          "answer": "C",
+          "rationale": "Paragraph B defines 'Skyglow' as 'the diffuse illumination of the night sky over populated areas'."
+        },
+        {
+          "type": "MCQ",
+          "question": "How does ALAN primarily affect sea turtle hatchlings? [MCQ]",
+          "options": [
+            "A. It increases their natural predation rates on the beach.",
+            "B. It prevents them from emerging from their nests.",
+            "C. It disorients them, leading them away from the ocean.",
+            "D. It causes premature hatching due to increased warmth."
+          ],
+          "answer": "C",
+          "rationale": "Paragraph D states 'Artificial beach lighting often lures them inland, where they become vulnerable'."
+        },
+        {
+          "type": "MCQ",
+          "question": "What is one recommended mitigation strategy for light pollution? [MCQ]",
+          "options": [
+            "A. Increasing the intensity of blue-rich lights.",
+            "B. Encouraging widespread use of unshielded fixtures.",
+            "C. Directing light downwards using shielded fixtures.",
+            "D. Extending the period of illumination throughout the night."
+          ],
+          "answer": "C",
+          "rationale": "Paragraph H states, 'Shielding light fixtures so that light is directed downwards... is crucial'."
+        },
+        {
+          "type": "TFNG",
+          "question": "Light pollution is generally considered a more significant environmental issue than climate change. [TFNG]",
+          "answer": "False",
+          "rationale": "Paragraph A states light pollution is 'often overlooked in environmental discussions dominated by concerns like climate change'."
+        },
+        {
+          "type": "TFNG",
+          "question": "Only nocturnal animals are significantly affected by artificial light at night. [TFNG]",
+          "answer": "False",
+          "rationale": "The passage mentions crepuscular species (Para B), plants (Para E), and humans (Para F)."
+        },
+        {
+          "type": "TFNG",
+          "question": "The blue-rich light from modern LEDs can suppress melatonin production in humans. [TFNG]",
+          "answer": "True",
+          "rationale": "Paragraph F states blue-rich light 'suppresses melatonin production, a hormone essential for sleep'."
+        },
+        {
+          "type": "TFNG",
+          "question": "Dark Sky Reserves are established to attract more tourists to nocturnal environments. [TFNG]",
+          "answer": "Not Given",
+          "rationale": "Paragraph H mentions Dark Sky Reserves 'to preserve pristine nocturnal environments', but not for tourism."
+        },
+        {
+          "type": "SentenceCompletion",
+          "question": "Light pollution modifies essential _______________ of nocturnal and crepuscular species. [SentenceCompletion]",
+          "answer": "behaviors",
+          "rationale": "Paragraph B states light pollution modifies 'essential behaviors of nocturnal and crepuscular species'."
+        },
+        {
+          "type": "SentenceCompletion",
+          "question": "Many nocturnal insects are fatally _______________ to artificial lights. [SentenceCompletion]",
+          "answer": "attracted",
+          "rationale": "Paragraph C states 'many nocturnal insects, such as moths, are fatally attracted to artificial lights'."
+        },
+        {
+          "type": "SentenceCompletion",
+          "question": "The timing of coral _______________ is often cued by the lunar cycle. [SentenceCompletion]",
+          "answer": "spawning",
+          "rationale": "Paragraph D explains that 'The timing of coral spawning... is often cued by the lunar cycle'."
+        },
+        {
+          "type": "SentenceCompletion",
+          "question": "Plants rely on _______________ to regulate processes like flowering and leaf shedding. [SentenceCompletion]",
+          "answer": "photoperiodism",
+          "rationale": "Paragraph E states plants rely on 'day-night cycles (photoperiodism) to regulate key physiological processes'."
+        },
+        {
+          "type": "SentenceCompletion",
+          "question": "The loss of truly dark environments undermines the _______________ and stability of complex ecological communities. [SentenceCompletion]",
+          "answer": "resilience",
+          "rationale": "Paragraph G states, 'The loss of truly dark environments... undermines the resilience and stability of complex ecological communities'."
+        }
+      ]
+    },
+    {
+      "passageTitle": "The Elusive Landscape of Memory: Encoding, Storage, and Retrieval",
+      "passageText": "A. Memory is the bedrock of human experience, shaping identity, enabling learning, and allowing us to navigate the world. From recalling a childhood scent to complex equations, storing and retrieving information is fundamental to consciousness. Yet, memory is not a perfect recording device; it is a dynamic, reconstructive process, often flawed, and surprisingly susceptible to change. The intricate mechanisms by which our brains encode, store, and retrieve information, and why we often forget, remain subjects of profound scientific inquiry.\n\nB. Psychologists categorize memory into distinct systems. Sensory memory briefly holds fleeting sensory impressions (milliseconds). Short-term memory (STM), or working memory, holds limited information (5-9 items) for about 20-30 seconds, crucial for immediate tasks. Long-term memory (LTM) is vast, potentially limitless in capacity and duration. LTM subdivides into explicit (declarative) memory, involving conscious recall of facts (semantic) and events (episodic), and implicit (non-declarative) memory, operating unconsciously for skills, habits, and conditioning.\n\nC. The journey into LTM begins with encoding: converting sensory information into a storable brain form. Effective encoding requires attention and deeper processing, such as elaborative rehearsal (connecting new to existing knowledge) and organization. Simple repetition (maintenance rehearsal) is less effective for long-term retention than actively considering meaning and relevance. More connections made during encoding create more retrieval pathways.\n\nD. Stored information must be maintained over time through consolidation, stabilizing fragile new memories into permanent forms. The hippocampus is critical for consolidating explicit memories but doesn't store them permanently. Consolidated memories distribute across various cortical regions. Synaptic plasticity, the ability of neuronal connections to strengthen or weaken, forms the cellular basis of memory storage.\n\nE. Retrieval is accessing stored information, through recall (spontaneous recollection) or recognition (identifying learned information). Retrieval is significantly aided by cues, internal or external stimuli. The context of encoding also serves as a powerful retrieval cue; remembering is often easier in the same environment or emotional state as when learned, known as context-dependent or state-dependent memory.\n\nF. Forgetting, though frustrating, is vital for filtering irrelevant information. Decay theory suggests memories fade if unused. Interference theory proposes other memories block retrieval: proactive (old interferes with new) or retroactive (new interferes with old). Motivated forgetting, where painful memories are unconsciously suppressed, is scientifically debated.\n\nG. Human memory's most striking characteristic is its reconstructive nature. We don't retrieve perfect recordings; we reconstruct, filling gaps with inferences or suggestions. This makes memory susceptible to distortion and false memories. Eyewitness testimony, for example, is notoriously unreliable, as stress, leading questions, and post-event information can alter recollections. Research demonstrates how easily false memories can be implanted, showing memories are dynamic narratives, not always faithful records.\n\nH. Memory can be enhanced. Mnemonic devices (acronyms, rhymes, method of loci) aid encoding and retrieval. Spaced repetition is more effective than cramming. Sleep is critical for memory consolidation, transferring memories from hippocampus to cortical storage during deep sleep. Exercise, healthy diet, and stress management also support memory function.\n\nI. The neurological basis of memory lies in neuronal connections, strengthened via long-term potentiation (LTP). Different brain regions specialize in memory types: hippocampus for new explicit memories, amygdala for emotional ones, cerebellum for procedural. Damage (injury, Alzheimer's) causes amnesia, highlighting memory systems' complexity. Understanding these mechanisms offers hope for memory disorder interventions.",
+      "questions": [
+        {
+          "type": "MCQ",
+          "question": "Which of the following best describes the author's view of human memory? [MCQ]",
+          "options": [
+            "A. It is a perfect and unchanging record of past events.",
+            "B. It is a dynamic and often flawed reconstructive process.",
+            "C. It is primarily concerned with storing factual information.",
+            "D. It is immune to external influences or suggestions."
+          ],
+          "answer": "B",
+          "rationale": "Paragraph A states, 'memory is not a perfect recording device; it is a dynamic, reconstructive process, often flawed'."
+        },
+        {
+          "type": "MCQ",
+          "question": "What is the approximate duration for which short-term memory typically holds information? [MCQ]",
+          "options": [
+            "A. Milliseconds",
+            "B. A few hours",
+            "C. About 20-30 seconds",
+            "D. Indefinitely"
+          ],
+          "answer": "C",
+          "rationale": "Paragraph B states Short-term memory 'holds... for about 20-30 seconds'."
+        },
+        {
+          "type": "MCQ",
+          "question": "What is meant by 'elaborative rehearsal' in the context of memory encoding? [MCQ]",
+          "options": [
+            "A. Simply repeating information until it is learned.",
+            "B. Connecting new information to existing knowledge.",
+            "C. Recalling information spontaneously without cues.",
+            "D. Ignoring irrelevant details to focus on key facts."
+          ],
+          "answer": "B",
+          "rationale": "Paragraph C describes elaborative rehearsal as 'connecting new information to existing knowledge'."
+        },
+        {
+          "type": "MCQ",
+          "question": "Which brain structure is primarily responsible for consolidating explicit memories? [MCQ]",
+          "options": [
+            "A. The cerebellum",
+            "B. The amygdala",
+            "C. The hippocampus",
+            "D. The frontal lobe"
+          ],
+          "answer": "C",
+          "rationale": "Paragraph D states, 'The hippocampus... plays a critical role in consolidating explicit memories'."
+        },
+        {
+          "type": "TFNG",
+          "question": "Sensory memory has an almost limitless capacity. [TFNG]",
+          "answer": "False",
+          "rationale": "Sensory memory is 'briefest' and 'fleeting' (Paragraph B), while LTM is 'limitless'."
+        },
+        {
+          "type": "TFNG",
+          "question": "Long-term memory is always consciously accessible. [TFNG]",
+          "answer": "False",
+          "rationale": "LTM includes implicit memory, which 'operates unconsciously' (Paragraph B)."
+        },
+        {
+          "type": "TFNG",
+          "question": "The hippocampus permanently stores consolidated explicit memories. [TFNG]",
+          "answer": "False",
+          "rationale": "The hippocampus 'does not store them permanently' (Paragraph D)."
+        },
+        {
+          "type": "TFNG",
+          "question": "Decay theory suggests that memories actively interfere with each other. [TFNG]",
+          "answer": "False",
+          "rationale": "Decay theory suggests memories 'fade over time if not regularly accessed', while interference theory involves blocking (Paragraph F)."
+        },
+        {
+          "type": "TFNG",
+          "question": "Eyewitness testimony is generally considered a highly reliable form of evidence. [TFNG]",
+          "answer": "False",
+          "rationale": "Eyewitness testimony 'can be notoriously unreliable' due to various factors (Paragraph G)."
+        },
+        {
+          "type": "TFNG",
+          "question": "Cramming for an exam is more effective than spaced repetition for long-term retention. [TFNG]",
+          "answer": "False",
+          "rationale": "Spaced repetition 'is far more effective than cramming' (Paragraph H)."
+        },
+        {
+          "type": "ShortAnswer",
+          "question": "What is another name for short-term memory? [ShortAnswer]",
+          "answer": "working memory",
+          "rationale": "Paragraph B states, 'Short-term memory (STM), also known as working memory'."
+        },
+        {
+          "type": "ShortAnswer",
+          "question": "What kind of memory involves conscious recall of facts? [ShortAnswer]",
+          "answer": "semantic memory",
+          "rationale": "Paragraph B mentions 'explicit (declarative) memory, which involves conscious recall... (e.g., semantic for facts)'."
+        },
+        {
+          "type": "ShortAnswer",
+          "question": "What is the cellular basis of memory storage? [ShortAnswer]",
+          "answer": "synaptic plasticity",
+          "rationale": "Paragraph D states, 'Synaptic plasticity... is the cellular basis of memory storage'."
+        },
+        {
+          "type": "ShortAnswer",
+          "question": "What is the process of spontaneously bringing information to mind called? [ShortAnswer]",
+          "answer": "recall",
+          "rationale": "Paragraph E describes retrieval as 'recall (spontaneously bringing information to mind)'."
+        }
+      ]
+    }
+  ],
+  "_history": [
+    {
+      "passages": [
+        {
+          "passageTitle": "The Enigma of Laughter",
+          "passageText": "A. Laughter, a universally recognized human expression, is far more complex than a simple display of amusement. It is a fundamental, deeply ingrained aspect of human behavior, cutting across cultures and ages. Despite its ubiquity, the precise mechanisms and purposes of laughter have long puzzled scientists and philosophers alike. From ancient Greece to modern neuroscience, the quest to understand why we laugh, and what role it plays in our lives, continues to unravel a rich tapestry of physiological, psychological, and social functions. It is not merely a reaction to humor, but a sophisticated communication tool and a vital component of human well-being.\n\nB. On a physiological level, laughter is a rapid, involuntary, and often noisy contraction of the diaphragm and respiratory muscles, accompanied by characteristic sounds and often facial expressions. It is an intricate reflex involving various brain regions, including the prefrontal cortex, the limbic system (associated with emotion), and the brainstem. The physical act of laughing can cause an immediate increase in heart rate and blood pressure, followed by a period of muscle relaxation. This physiological sequence suggests a strong link to stress reduction and physical well-being. The distinctive sound of laughter is also highly recognizable and elicits specific responses in listeners, indicating its powerful communicative potential even before any verbal content is processed.\n\nC. One of the most compelling theories regarding laughter's purpose is its role in social bonding. Laughter is inherently contagious; hearing someone laugh often prompts others to join in, even if they are unaware of the original stimulus. This shared experience fosters a sense of unity and strengthens social ties within a group. Anthropological studies suggest that early humans may have used laughter as a non-verbal signal of safety and shared understanding, consolidating group cohesion in the absence of complex language. In modern society, laughter continues to be a powerful social lubricant, easing tension, diffusing conflict, and promoting feelings of camaraderie among friends, family, and even strangers.\n\nD. Beyond its social functions, laughter is increasingly recognized for its significant health benefits. It acts as a natural stress reliever, reducing levels of stress hormones like cortisol and adrenaline. The physical exertion involved in a hearty laugh also works various muscle groups, including the diaphragm and abdominal muscles, providing a mild form of exercise. Furthermore, laughter has been shown to boost the immune system by increasing the production of antibody-producing cells and enhancing the effectiveness of T-cells. Studies have even indicated that laughter can help alleviate pain, perhaps by stimulating the release of endorphins, the body's natural painkillers. These physiological responses underscore laughter's importance not just for mental well-being but for overall physical health.\n\nE. The cognitive dimension of laughter primarily revolves around the 'incongruity theory,' which posits that humor arises when we perceive a sudden mismatch between what we expect and what actually happens. This theory suggests that laughter is our brain's way of resolving or reacting to this perceived incongruity. For example, a joke often sets up an expectation only to deliver a surprising, unexpected punchline. The sudden shift in perspective, the violation of a norm, or the absurdity of a situation can all trigger laughter as the mind processes the discrepancy. This intellectual engagement with the unexpected is a key component of understanding why certain situations strike us as funny while others do not.\n\nF. Laughter is also a subtle yet powerful form of communication, often conveying nuances that words alone cannot. It can signal agreement, convey a shared understanding, or even express discomfort or nervousness. The type and intensity of laughter can vary widely, from a polite chuckle to a boisterous guffaw, each carrying different social implications. For instance, nervous laughter might indicate anxiety or embarrassment, while a genuine laugh conveys warmth and openness. In social interactions, the timing and context of laughter are crucial, influencing how messages are received and how relationships are perceived. It is a dynamic non-verbal cue that enriches human interaction.\n\nG. While often associated with positive emotions, laughter can also have a darker, more complex side. Mockery, ridicule, and sarcasm can be delivered through laughter, transforming it into a tool of social exclusion or aggression. \"Gallows humor\" arises in grim situations, often as a coping mechanism, but can appear insensitive or cruel to outsiders. Cruel laughter, deriving from another's misfortune or pain, highlights the capacity for human callousness. This demonstrates that laughter is not inherently benign but takes on the moral valence of its intent and context. Understanding these darker aspects is crucial for a complete picture of laughter's role in human behavior.\n\nH. In conclusion, laughter is far more than a simple reflex; it is a complex, multi-faceted phenomenon that plays a crucial role in human life. From its intricate physiological underpinnings to its profound impact on social dynamics and individual well-being, laughter serves a myriad of purposes. It is a powerful social connector, a natural healer, a cognitive response to incongruity, and a nuanced form of communication. While predominantly positive, its capacity for darker expressions underscores its versatility and complexity. Continued research into the enigma of laughter promises to deepen our understanding of what it means to be human.",
+          "questions": [
+            {
+              "type": "MatchingHeadings",
+              "question": "[MatchingHeadings] Choose the correct heading for Paragraph B from the list of headings below.",
+              "options": [
+                "i. Laughter as a healing force",
+                "ii. The physical mechanics of laughter",
+                "iii. How we learn to laugh",
+                "iv. Connecting through shared humor",
+                "v. The dark side of amusement",
+                "vi. Laughter's intellectual dimension",
+                "vii. The global reach of laughter"
+              ],
+              "answer": "ii",
+              "rationale": "Paragraph B details the physiological processes and brain regions involved in laughter."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "[MatchingHeadings] Choose the correct heading for Paragraph C from the list of headings below.",
+              "options": [
+                "i. Laughter as a healing force",
+                "ii. The physical mechanics of laughter",
+                "iii. How we learn to laugh",
+                "iv. Connecting through shared humor",
+                "v. The dark side of amusement",
+                "vi. Laughter's intellectual dimension",
+                "vii. The global reach of laughter"
+              ],
+              "answer": "iv",
+              "rationale": "Paragraph C focuses on laughter's role in social bonding and strengthening group ties."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "[MatchingHeadings] Choose the correct heading for Paragraph D from the list of headings below.",
+              "options": [
+                "i. Laughter as a healing force",
+                "ii. The physical mechanics of laughter",
+                "iii. How we learn to laugh",
+                "iv. Connecting through shared humor",
+                "v. The dark side of amusement",
+                "vi. Laughter's intellectual dimension",
+                "vii. The global reach of laughter"
+              ],
+              "answer": "i",
+              "rationale": "Paragraph D discusses laughter's benefits for stress reduction, immune system, and pain relief."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "[MatchingHeadings] Choose the correct heading for Paragraph E from the list of headings below.",
+              "options": [
+                "i. Laughter as a healing force",
+                "ii. The physical mechanics of laughter",
+                "iii. How we learn to laugh",
+                "iv. Connecting through shared humor",
+                "v. The dark side of amusement",
+                "vi. Laughter's intellectual dimension",
+                "vii. The global reach of laughter"
+              ],
+              "answer": "vi",
+              "rationale": "Paragraph E explains the 'incongruity theory' and the cognitive processing of humor."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "[MatchingHeadings] Choose the correct heading for Paragraph G from the list of headings below.",
+              "options": [
+                "i. Laughter as a healing force",
+                "ii. The physical mechanics of laughter",
+                "iii. How we learn to laugh",
+                "iv. Connecting through shared humor",
+                "v. The dark side of amusement",
+                "vi. Laughter'            s intellectual dimension",
+                "vii. The global reach of laughter"
+              ],
+              "answer": "v",
+              "rationale": "Paragraph G explores negative uses of laughter like mockery, ridicule, and cruelty."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] Laughter is a simple reaction to humor, easily understood by scientists.",
+              "options": [],
+              "answer": "False",
+              "rationale": "Paragraph A states laughter is 'far more complex' and 'puzzled scientists and philosophers alike'."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] The specific sound of laughter can convey messages even before words are spoken.",
+              "options": [],
+              "answer": "True",
+              "rationale": "Paragraph B mentions 'distinctive sound...elicit specific responses...even before any verbal content is processed'."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] Nervous laughter is generally perceived as a sign of warmth and openness.",
+              "options": [],
+              "answer": "False",
+              "rationale": "Paragraph F states 'nervous laughter might indicate anxiety or embarrassment, while a genuine laugh conveys warmth'."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] The ultimate purpose of laughter has been fully understood and documented by recent research.",
+              "options": [],
+              "answer": "False",
+              "rationale": "Paragraph H states 'Continued research into the enigma of laughter promises to deepen our understanding'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "[SentenceCompletion] Laughter is considered a sophisticated communication tool and a vital component of human _______________.",
+              "options": [],
+              "answer": "well-being",
+              "rationale": "Paragraph A identifies laughter as 'a vital component of human well-being'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "[SentenceCompletion] In social interactions, both the timing and _______________ of laughter are crucial.",
+              "options": [],
+              "answer": "context",
+              "rationale": "Paragraph F states 'the timing and context of laughter are crucial'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "[SentenceCompletion] Understanding the darker aspects of laughter is crucial for a _______________ picture of its role.",
+              "options": [],
+              "answer": "complete",
+              "rationale": "Paragraph G concludes, 'Understanding these darker aspects is crucial for a complete picture'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "[SentenceCompletion] Laughter is described as a complex, multi-faceted phenomenon that plays a _______________ role in human life.",
+              "options": [],
+              "answer": "crucial",
+              "rationale": "Paragraph H states laughter is 'a complex, multi-faceted phenomenon that plays a crucial role in human life'."
+            }
+          ]
+        },
+        {
+          "passageTitle": "The Science of Sleep and Dreams",
+          "passageText": "A. Sleep, a fundamental biological necessity, occupies roughly one-third of our lives. Far from being a state of passive rest, it is a highly active and organized process vital for physical and mental restoration. Scientists have categorized sleep into distinct stages, broadly divided into Non-Rapid Eye Movement (NREM) sleep and Rapid Eye Movement (REM) sleep. Understanding these stages and their functions is crucial to appreciating sleep's profound impact on our health, mood, and cognitive abilities.\n\nB. NREM sleep accounts for about 75% of our total sleep time and is further subdivided into three stages. Stage 1 NREM is light sleep, a transitional phase between wakefulness and sleep, where muscle activity slows, and eye movements are slow. Stage 2 NREM is characterized by a further slowing of heart rate and breathing, a drop in body temperature, and the appearance of 'sleep spindles' and 'K-complexes' on an electroencephalogram (EEG), indicating the brain is actively inhibiting sensory input. Stage 3 NREM, also known as deep sleep or slow-wave sleep, is the most restorative period. During this stage, the brain produces delta waves, and it is most difficult to awaken someone. This deep sleep is essential for physical recovery, growth hormone release, and immune system repair.\n\nC. REM sleep, which makes up the remaining 25% of our sleep, is a remarkably different state. It is characterized by rapid eye movements, increased brain activity (often resembling wakefulness), temporary paralysis of muscles (atonia), and vivid dreaming. Although the body is largely immobile, the brain is highly active, consolidating memories, processing emotions, and engaging in complex cognitive functions. Dreams are most frequently recalled when awakened during REM sleep, suggesting a strong link between this stage and the vivid narratives we experience during slumber. A typical night's sleep involves cycling through NREM and REM stages multiple times, with REM periods lengthening as the night progresses.\n\nD. The functions of sleep extend beyond mere rest. One primary function is memory consolidation. During both NREM and REM sleep, the brain actively processes and stores new information acquired during wakefulness, strengthening neural connections and sifting out less important data. Studies have shown that a good night's sleep significantly improves learning and retention. Sleep also plays a crucial role in emotional regulation. Adequate sleep helps us process emotional experiences, reduces reactivity to stress, and supports mental resilience. Chronic sleep deprivation, conversely, is strongly linked to mood disorders, anxiety, and impaired decision-making.\n\nE. Dreams, those mysterious narratives of our sleeping minds, have captivated humanity for millennia. Historically, dreams were often interpreted as messages from the divine or omens of the future. Modern scientific theories, however, offer more grounded explanations. One prominent theory, the Activation-Synthesis Hypothesis, proposes that dreams are the brain's attempt to make sense of random neural signals and memories during REM sleep, creating a coherent story out of essentially meaningless data. Another perspective suggests that dreams serve an evolutionary purpose, acting as a \"threat simulation\" to prepare us for real-life dangers, or as a way to safely process intense emotions and challenging experiences.\n\nF. Another significant theory, rooted in psychology, posits that dreams are a window into our subconscious mind, reflecting our hidden desires, fears, and unresolved conflicts. Sigmund Freud, the father of psychoanalysis, famously theorized that dreams are the 'royal road to the unconscious,' serving as symbolic representations of suppressed thoughts. While modern neuroscience has largely moved beyond strict Freudian interpretations, the idea that dreams hold personal meaning and reflect our inner psychological landscape continues to resonate with many. The symbolism within dreams, according to this view, offers insights into our waking lives and emotional states.\n\nG. The impact of sleep deprivation is profound and far-reaching. Insufficient sleep compromises cognitive functions such as attention, concentration, problem-solving, and creativity. It impairs motor skills, increasing the risk of accidents, and weakens the immune system, making individuals more susceptible to illness. Long-term sleep deprivation is associated with serious health problems, including obesity, diabetes, cardiovascular disease, and reduced life expectancy. In our fast-paced modern world, where sleep is often sacrificed, understanding these consequences is more critical than ever.\n\nH. In conclusion, sleep and dreams are not passive or trivial aspects of human existence, but active and indispensable processes critical for physical health, mental well-being, and cognitive function. From the structured stages of NREM and REM sleep to the complex, often symbolic world of dreams, these nocturnal activities profoundly shape our waking lives. As research continues to uncover the intricate links between sleep, brain function, and overall health, the importance of prioritizing adequate, quality sleep becomes increasingly clear, highlighting its role as a cornerstone of human vitality.",
+          "questions": [
+            {
+              "type": "MCQ",
+              "question": "[MCQ] Which of the following is NOT a characteristic of Stage 2 NREM sleep?",
+              "options": [
+                "A. Slowing heart rate and breathing",
+                "B. Appearance of delta waves",
+                "C. Drop in body temperature",
+                "D. Active inhibition of sensory input by the brain"
+              ],
+              "answer": "B",
+              "rationale": "Paragraph B states delta waves are produced during Stage 3 NREM, not Stage 2."
+            },
+            {
+              "type": "MCQ",
+              "question": "[MCQ] According to the text, what is a primary function of sleep for the brain?",
+              "options": [
+                "A. Generating random neural signals",
+                "B. Consolidating memories",
+                "C. Causing temporary muscle paralysis",
+                "D. Activating threat simulation"
+              ],
+              "answer": "B",
+              "rationale": "Paragraph D states 'One primary function is memory consolidation' during both NREM and REM sleep."
+            },
+            {
+              "type": "MCQ",
+              "question": "[MCQ] What does the Activation-Synthesis Hypothesis suggest about dreams?",
+              "options": [
+                "A. They are direct messages from the divine.",
+                "B. They serve to process suppressed thoughts.",
+                "C. They are the brain's attempt to make sense of random neural activity.",
+                "D. They primarily simulate real-life dangers."
+              ],
+              "answer": "C",
+              "rationale": "Paragraph E states dreams are 'the brain's attempt to make sense of random neural signals'."
+            },
+            {
+              "type": "MCQ",
+              "question": "[MCQ] Which of the following is explicitly mentioned as a negative consequence of long-term sleep deprivation?",
+              "options": [
+                "A. Increased creativity",
+                "B. Improved motor skills",
+                "C. Reduced life expectancy",
+                "D. Enhanced attention"
+              ],
+              "answer": "C",
+              "rationale": "Paragraph G states 'Long-term sleep deprivation is associated with serious health problems... and reduced life expectancy'."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] Sleep is a passive state of rest that requires little brain activity.",
+              "options": [],
+              "answer": "False",
+              "rationale": "Paragraph A states sleep is 'a highly active and organized process' and 'far from being a state of passive rest'."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] Dreams are most frequently recalled when an individual wakes up during NREM sleep.",
+              "options": [],
+              "answer": "False",
+              "rationale": "Paragraph C states 'Dreams are most frequently recalled when awakened during REM sleep'."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] Adequate sleep helps to regulate emotions and supports mental resilience.",
+              "options": [],
+              "answer": "True",
+              "rationale": "Paragraph D states 'Adequate sleep helps us process emotional experiences, reduces reactivity to stress, and supports mental resilience'."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] Sigmund Freud's theories about dreams are now completely disregarded by modern neuroscience.",
+              "options": [],
+              "answer": "False",
+              "rationale": "Paragraph F says 'While modern neuroscience has largely moved beyond strict Freudian interpretations, the idea... continues to resonate'."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] Chronic sleep deprivation has no direct link to mental health issues like anxiety.",
+              "options": [],
+              "answer": "False",
+              "rationale": "Paragraph D states 'Chronic sleep deprivation... is strongly linked to mood disorders, anxiety'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "[ShortAnswer] Which type of sleep is considered the most restorative period?",
+              "options": [],
+              "answer": "Stage 3 NREM",
+              "rationale": "Paragraph B refers to 'Stage 3 NREM... as deep sleep... is the most restorative period'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "[ShortAnswer] What is the term for the temporary paralysis of muscles observed during REM sleep?",
+              "options": [],
+              "answer": "atonia",
+              "rationale": "Paragraph C describes REM sleep as characterized by 'temporary paralysis of muscles (atonia)'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "[ShortAnswer] What does long-term sleep deprivation weaken, making individuals more prone to illness?",
+              "options": [],
+              "answer": "immune system",
+              "rationale": "Paragraph G states sleep deprivation 'weakens the immune system, making individuals more susceptible to illness'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "[ShortAnswer] What fraction of our lives is approximately spent sleeping?",
+              "options": [],
+              "answer": "one-third",
+              "rationale": "Paragraph A states sleep 'occupies roughly one-third of our lives'."
+            }
+          ]
+        },
+        {
+          "passageTitle": "The Future of Urban Farming",
+          "passageText": "A. As global populations continue to urbanize at an unprecedented rate, cities face mounting challenges regarding food security, environmental sustainability, and public health. Traditional agricultural models, often distant from consumption centers, contribute significantly to carbon emissions through transportation and rely on extensive land and water use. Urban farming, the practice of cultivating, processing, and distributing food in or around urban areas, offers a compelling solution to many of these challenges, promising a more resilient and sustainable food system for the future. It encompasses a diverse range of practices, from community gardens and rooftop farms to vertical farms and hydroponic systems.\n\nB. One of the primary benefits of urban farming is its potential to enhance food security and access. By bringing food production closer to consumers, urban farms reduce reliance on long supply chains, making fresh produce more readily available, especially in 'food deserts' – areas with limited access to affordable, nutritious food. This localized production can lower food costs, improve dietary health, and empower communities by giving residents more control over their food sources. For many urban dwellers, particularly those in low-income neighborhoods, urban farming provides a crucial source of fresh, healthy, and culturally appropriate foods that might otherwise be out of reach.\n\nC. Environmentally, urban farming offers numerous advantages. It significantly cuts down on 'food miles,' the distance food travels from farm to plate, thereby reducing greenhouse gas emissions associated with transportation. Furthermore, urban farms can transform neglected urban spaces, such as vacant lots or rooftops, into productive green areas. This green infrastructure helps mitigate the urban heat island effect, improve air quality by absorbing pollutants, and enhance biodiversity. Techniques like hydroponics and aquaponics, often employed in urban settings, use significantly less water than conventional agriculture, addressing concerns about water scarcity.\n\nD. Urban farming also fosters a stronger sense of community and provides educational opportunities. Community gardens, for example, bring people together, encouraging social interaction, knowledge sharing, and collective effort. They can serve as outdoor classrooms, teaching residents about botany, sustainable practices, and nutrition. For children, participating in urban farming can cultivate an appreciation for nature, healthy eating habits, and an understanding of where their food comes comes from. These social benefits extend beyond mere food production, contributing to the overall well-being and cohesion of urban neighborhoods.\n\nE. Despite its numerous advantages, urban farming faces several hurdles. Space constraints are paramount in densely populated cities, making large-scale production challenging. Access to clean soil, free from contaminants, is another concern, particularly in former industrial areas. Initial setup costs for advanced systems like vertical farms or controlled-environment agriculture can be substantial, requiring significant investment. Regulatory frameworks in many cities are not yet adapted to urban agriculture, posing challenges for zoning, water rights, and food safety standards. Furthermore, the economic viability of small-scale urban farms can be precarious without supportive policies or niche markets.\n\nF. Technological advancements are rapidly overcoming some of these limitations. Vertical farming, where crops are grown in vertically stacked layers often indoors, maximizes space utilization and allows for year-round production irrespective of climate. Hydroponics (growing plants in water with nutrient solutions) and aquaponics (combining aquaculture with hydroponics) are highly efficient, consuming up to 90% less water than traditional farming and eliminating the need for soil. LED lighting, environmental controls, and automation further enhance productivity and resource efficiency, transforming urban spaces into high-yield agricultural zones. These innovations are making urban farming increasingly scalable and economically competitive.\n\nG. Looking ahead, the integration of urban farming into city planning is crucial. Policies that incentivize the conversion of underutilized spaces, provide financial support for urban farming initiatives, and streamline regulatory processes will be vital for its widespread adoption. Educational programs and public awareness campaigns can also play a key role in fostering community engagement and consumer demand for locally grown produce. Collaborations between urban farms, local businesses, and public institutions can create robust local food economies, providing employment opportunities and strengthening community resilience.\n\nH. In conclusion, urban farming represents a powerful paradigm shift in how we feed our growing cities. While challenges exist, particularly concerning space, initial investment, and regulatory adaptation, ongoing technological innovations and increasing public and political will are paving the way for its expansion. By transforming rooftops, vacant lots, and even abandoned buildings into productive green spaces, urban farming offers a sustainable, equitable, and resilient model for urban food systems, contributing significantly to food security, environmental health, and community vitality in the 21st century.",
+          "questions": [
+            {
+              "type": "MatchingHeadings",
+              "question": "[MatchingHeadings] Choose the correct heading for Paragraph B from the list of headings below.",
+              "options": [
+                "i. Economic benefits and community empowerment",
+                "ii. Overcoming barriers through innovation",
+                "iii. Environmental advantages of local food production",
+                "iv. Social connections and learning opportunities",
+                "v. The definition and scope of urban agriculture",
+                "vi. Regulatory and financial challenges",
+                "vii. The role of planning for future growth"
+              ],
+              "answer": "i",
+              "rationale": "Paragraph B discusses enhancing food security, lowering costs, improving health, and empowering communities."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "[MatchingHeadings] Choose the correct heading for Paragraph C from the list of headings below.",
+              "options": [
+                "i. Economic benefits and community empowerment",
+                "ii. Overcoming barriers through innovation",
+                "iii. Environmental advantages of local food production",
+                "iv. Social connections and learning opportunities",
+                "v. The definition and scope of urban agriculture",
+                "vi. Regulatory and financial challenges",
+                "vii. The role of planning for future growth"
+              ],
+              "answer": "iii",
+              "rationale": "Paragraph C focuses on reducing food miles, mitigating urban heat, and water efficiency."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "[MatchingHeadings] Choose the correct heading for Paragraph D from the list of headings below.",
+              "options": [
+                "i. Economic benefits and community empowerment",
+                "ii. Overcoming barriers through innovation",
+                "iii. Environmental advantages of local food production",
+                "iv. Social connections and learning opportunities",
+                "v. The definition and scope of urban agriculture",
+                "vi. Regulatory and financial challenges",
+                "vii. The role of planning for future growth"
+              ],
+              "answer": "iv",
+              "rationale": "Paragraph D explains how urban farming fosters community and provides educational benefits."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "[MatchingHeadings] Choose the correct heading for Paragraph E from the list of headings below.",
+              "options": [
+                "i. Economic benefits and community empowerment",
+                "ii. Overcoming barriers through innovation",
+                "iii. Environmental advantages of local food production",
+                "iv. Social connections and learning opportunities",
+                "v. The definition and scope of urban agriculture",
+                "vi. Regulatory and financial challenges",
+                "vii. The role of planning for future growth"
+              ],
+              "answer": "vi",
+              "rationale": "Paragraph E details challenges such as space, clean soil, setup costs, and regulatory frameworks."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "[MatchingHeadings] Choose the correct heading for Paragraph F from the list of headings below.",
+              "options": [
+                "i. Economic benefits and community empowerment",
+                "ii. Overcoming barriers through innovation",
+                "iii. Environmental advantages of local food production",
+                "iv. Social connections and learning opportunities",
+                "v. The definition and scope of urban agriculture",
+                "vi. Regulatory and financial challenges",
+                "vii. The role of planning for future growth"
+              ],
+              "answer": "ii",
+              "rationale": "Paragraph F discusses how vertical farming, hydroponics, and automation overcome limitations."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "[SentenceCompletion] Urbanization presents cities with challenges regarding food security, environmental sustainability, and _______________.",
+              "options": [],
+              "answer": "public health",
+              "rationale": "Paragraph A states cities face 'challenges regarding food security, environmental sustainability, and public health'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "[SentenceCompletion] In 'food deserts,' urban farms can make fresh produce more readily _______________.",
+              "options": [],
+              "answer": "available",
+              "rationale": "Paragraph B states urban farms make produce 'more readily available, especially in 'food deserts'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "[SentenceCompletion] The practice of urban farming can help mitigate the _______________ effect in cities.",
+              "options": [],
+              "answer": "urban heat island",
+              "rationale": "Paragraph C notes green infrastructure 'helps mitigate the urban heat island effect'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "[SentenceCompletion] Advanced urban farming systems often face substantial _______________ for initial setup.",
+              "options": [],
+              "answer": "setup costs",
+              "rationale": "Paragraph E mentions 'Initial setup costs for advanced systems... can be substantial'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "[SentenceCompletion] Hydroponics and aquaponics use significantly less _______________ than conventional agriculture.",
+              "options": [],
+              "answer": "water",
+              "rationale": "Paragraph F states these techniques consume 'up to 90% less water than traditional farming'."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] Traditional agriculture typically has a lower carbon footprint than urban farming due to its scale.",
+              "options": [],
+              "answer": "False",
+              "rationale": "Paragraph A states traditional agriculture 'contribute significantly to carbon emissions through transportation'."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] Urban farming necessarily leads to higher food costs for consumers.",
+              "options": [],
+              "answer": "False",
+              "rationale": "Paragraph B states 'This localized production can lower food costs'."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] Urban farms can improve air quality by releasing more pollutants into the atmosphere.",
+              "options": [],
+              "answer": "False",
+              "rationale": "Paragraph C states urban farms 'improve air quality by absorbing pollutants'."
+            },
+            {
+              "type": "TFNG",
+              "question": "[TFNG] Most city planning regulations are already well-adapted to the needs of urban agriculture.",
+              "options": [],
+              "answer": "False",
+              "rationale": "Paragraph E states 'Regulatory frameworks in many cities are not yet adapted to urban agriculture'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passages": [
+        {
+          "passageTitle": "The Enduring Enigma of the Moai: Easter Island's Stone Giants",
+          "passageText": "Easter Island, or Rapa Nui as it is known to its Polynesian inhabitants, is one of the most remote inhabited islands on Earth, located in the southeastern Pacific Ocean. Despite its isolation, it is renowned worldwide for its extraordinary archaeological heritage: almost 900 colossal stone figures, known as moai, scattered across the island. These monolithic statues, some standing over 10 metres tall and weighing up to 80 tons, have long captivated the imagination of explorers, archaeologists, and the public alike, raising profound questions about the ancient Rapa Nui society that created them.\n\nThe majority of the moai were carved from tuff, a relatively soft volcanic rock, at Rano Raraku, a volcanic crater that served as the island's primary quarry. This site is remarkable not only for the sheer number of statues found there – nearly 400 moai in various stages of completion – but also for the tools left behind: simple basalt picks, testament to the ingenuity and perseverance of the carvers. Once carved, the statues were transported, sometimes many kilometres, to their final destinations, typically ceremonial platforms called 'ahu' along the coast. The exact methods used for quarrying, carving, and especially transporting these enormous figures remain a subject of intense debate and experimentation.\n\nEarly European visitors to Easter Island, such as the Dutch explorer Jacob Roggeveen in 1722, found a largely treeless island inhabited by a small population living in seemingly primitive conditions. This stark contrast with the monumental achievements of the moai led to theories of external intervention, even extraterrestrial involvement. However, archaeological and ethnohistorical research has firmly established that the moai were the product of the Rapa Nui people themselves, descendants of Polynesian seafarers who arrived on the island around 800-1200 CE.\n\nThe prevailing hypothesis regarding the transport of the moai suggests that the Rapa Nui used wooden sledges or rollers, possibly aided by ropes and levers, a method that would have required a large workforce and extensive use of timber. This theory connects directly to the environmental collapse that is believed to have afflicted Easter Island prior to European contact. Pollen analysis of sediment cores reveals that the island was once covered by a dense subtropical forest, including a now-extinct giant palm (Paschalococos disperta). By the time Europeans arrived, this forest had largely vanished.\n\nDeforestation is widely attributed to the Rapa Nui people, who cleared land for agriculture, used wood for fuel, housing, and canoes, and, crucially, for the construction and transport of the moai. The loss of the forest would have had catastrophic consequences: soil erosion, reduced agricultural productivity, and the disappearance of resources vital for fishing and building. This environmental degradation is often cited as a key factor in the decline of Rapa Nui society, leading to resource scarcity, inter-clan warfare, and a dramatic decrease in population, a period thought to have seen the toppling of many moai from their ahu.\n\nHowever, alternative theories propose that the environmental decline was not solely due to human activity. Some researchers suggest that climate change, such as prolonged droughts, or the arrival of rats (Rattus exulans) introduced by the Polynesian settlers, which may have consumed palm seeds and prevented forest regeneration, played a significant role. It's likely a combination of these factors, with human exploitation exacerbating natural vulnerabilities.\n\nRecent experimental archaeology has shed new light on the transport methods. One prominent theory, supported by observed moai features (such as rounded bases), suggests that the statues were 'walked' upright from the quarry to their ahu using ropes and a rocking motion by groups of people. This method, demonstrated successfully with replicas, would have required significantly less timber than the roller theory, potentially challenging the direct link between moai transport and the island's deforestation.\n\nThe purpose of the moai is generally understood to be ancestral worship. They are believed to represent deified ancestors or important living chiefs, serving as guardians of the island and its communities, embodying the spiritual power (mana) of the lineage. The placement of the moai, typically facing inland from the coast, suggests they watched over their descendants, protecting the villages and agricultural lands. The eyes of the moai, made from white coral and red scoria, were only inserted once the statues were erected on their ahu, 'activating' their spiritual power.\n\nDespite ongoing research, the full story of the Rapa Nui and their moai remains incomplete. The sheer scale of their achievement, their subsequent societal collapse, and the enduring mystery of how they moved their stone giants continue to fascinate and inspire scientific inquiry, making Easter Island a unique case study in human ingenuity, environmental impact, and cultural resilience.",
+          "questions": [
+            {
+              "type": "MatchingHeadings",
+              "question": "Choose the correct heading for Paragraph A from the list below. [MatchingHeadings]",
+              "options": [
+                "i. The tools and techniques of moai carving",
+                "ii. The global fascination with Easter Island's statues",
+                "iii. Explaining the origins of the Rapa Nui people",
+                "iv. The mystery of the moai's construction",
+                "v. The purpose and spiritual significance of the moai",
+                "vi. Environmental factors contributing to societal decline",
+                "vii. New theories on moai transportation"
+              ],
+              "answer": "ii",
+              "rationale": "Paragraph A introduces Easter Island and the moai, highlighting their worldwide fame and the questions they raise."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "Choose the correct heading for Paragraph B from the list below. [MatchingHeadings]",
+              "options": [
+                "i. The tools and techniques of moai carving",
+                "ii. The global fascination with Easter Island's statues",
+                "iii. Explaining the origins of the Rapa Nui people",
+                "iv. The mystery of the moai's construction",
+                "v. The purpose and spiritual significance of the moai",
+                "vi. Environmental factors contributing to societal decline",
+                "vii. New theories on moai transportation"
+              ],
+              "answer": "i",
+              "rationale": "Paragraph B describes the quarry, carving process, and tools used for the moai."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "Choose the correct heading for Paragraph C from the list below. [MatchingHeadings]",
+              "options": [
+                "i. The tools and techniques of moai carving",
+                "ii. The global fascination with Easter Island's statues",
+                "iii. Explaining the origins of the Rapa Nui people",
+                "iv. The mystery of the moai's construction",
+                "v. The purpose and spiritual significance of the moai",
+                "vi. Environmental factors contributing to societal decline",
+                "vii. New theories on moai transportation"
+              ],
+              "answer": "iii",
+              "rationale": "Paragraph C discusses early theories about moai builders and confirms their Polynesian origin."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "Choose the correct heading for Paragraph D from the list below. [MatchingHeadings]",
+              "options": [
+                "i. The tools and techniques of moai carving",
+                "ii. The global fascination with Easter Island's statues",
+                "iii. Explaining the origins of the Rapa Nui people",
+                "iv. The mystery of the moai's construction",
+                "v. The purpose and spiritual significance of the moai",
+                "vi. Environmental factors contributing to societal decline",
+                "vii. New theories on moai transportation"
+              ],
+              "answer": "iv",
+              "rationale": "Paragraph D discusses a primary hypothesis for moai transport and its link to deforestation."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "Choose the correct heading for Paragraph E from the list below. [MatchingHeadings]",
+              "options": [
+                "i. The tools and techniques of moai carving",
+                "ii. The global fascination with Easter Island's statues",
+                "iii. Explaining the origins of the Rapa Nui people",
+                "iv. The mystery of the moai's construction",
+                "v. The purpose and spiritual significance of the moai",
+                "vi. Environmental factors contributing to societal decline",
+                "vii. New theories on moai transportation"
+              ],
+              "answer": "vi",
+              "rationale": "Paragraph E focuses on the severe consequences of deforestation and its role in societal collapse."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "Choose the correct heading for Paragraph G from the list below. [MatchingHeadings]",
+              "options": [
+                "i. The tools and techniques of moai carving",
+                "ii. The global fascination with Easter Island's statues",
+                "iii. Explaining the origins of the Rapa Nui people",
+                "iv. The mystery of the moai's construction",
+                "v. The purpose and spiritual significance of the moai",
+                "vi. Environmental factors contributing to societal decline",
+                "vii. New theories on moai transportation"
+              ],
+              "answer": "vii",
+              "rationale": "Paragraph G discusses recent experimental archaeology and a new theory for moai transport."
+            },
+            {
+              "type": "TFNG",
+              "question": "The Rapa Nui people used sophisticated metal tools to carve the moai. [TFNG]",
+              "answer": "False",
+              "rationale": "The text states they used 'simple basalt picks' for carving, not metal tools."
+            },
+            {
+              "type": "TFNG",
+              "question": "Early European explorers believed the moai were built by extraterrestrials. [TFNG]",
+              "answer": "True",
+              "rationale": "The text mentions 'theories of external intervention, even extraterrestrial involvement' due to the moai's scale."
+            },
+            {
+              "type": "TFNG",
+              "question": "The 'walking' method for moving moai required more wood than the roller theory. [TFNG]",
+              "answer": "False",
+              "rationale": "The walking method 'would have required significantly less timber than the roller theory'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "Most moai were carved at Rano Raraku, a volcanic crater that functioned as the island's primary _____. [SentenceCompletion]",
+              "answer": "quarry",
+              "rationale": "Paragraph B states Rano Raraku 'served as the island's primary quarry'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "The giant palm, Paschalococos disperta, is now a(n) _____ species on Easter Island. [SentenceCompletion]",
+              "answer": "extinct",
+              "rationale": "Paragraph D mentions the 'now-extinct giant palm (Paschalococos disperta)'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "What is the name of the ceremonial platforms where the moai were typically erected? [ShortAnswer]",
+              "answer": "ahu",
+              "rationale": "Paragraph B mentions 'ceremonial platforms called 'ahu' along the coast'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "What material were the eyes of the moai made from, in addition to red scoria? [ShortAnswer]",
+              "answer": "white coral",
+              "rationale": "Paragraph H states: 'The eyes of the moai, made from white coral and red scoria'."
+            }
+          ]
+        },
+        {
+          "passageTitle": "The Remarkable Resilience of Ancient Seeds",
+          "passageText": "In the annals of archaeology and botany, few discoveries spark as much wonder as the successful germination of ancient seeds. These tiny time capsules, often dormant for centuries or even millennia, hold the genetic blueprint of long-lost plants, offering an unparalleled glimpse into past ecosystems, agricultural practices, and the incredible survival strategies embedded within life itself. The ability of seeds to withstand extreme conditions—desiccation, cold, heat, and even radiation—for extended periods, then spring to life, challenges our understanding of biological longevity.\n\nOne of the most famous instances of ancient seed revival occurred in 2005, when a team of scientists successfully germinated a date palm seed, dubbed 'Methuselah', estimated to be 2,000 years old. This seed was among several found during excavations at Masada, an ancient fortress in Israel, dating back to the time of King Herod. The resulting sapling, a male Phoenix dactylifera, represents the oldest known tree grown from a seed. Its successful cultivation provides invaluable insights into the genetics of ancient date palms, which were once a staple crop in the region but have since declined in genetic diversity.\n\nAnother significant discovery involves seeds from the arctic tundra. In 2012, Russian scientists announced the successful regeneration of a plant, Silene stenophylla, from fruit tissue that had been frozen for approximately 32,000 years. These seeds, preserved in permafrost near the Kolyma River in Siberia, were not merely dormant; the plant was grown from immature seed embryos contained within the fruit, suggesting an entirely different mechanism of long-term preservation. This record-breaking feat extended the known viability of plant material by tens of thousands of years and demonstrated the unique preservative properties of permafrost.\n\nThe implications of these discoveries are far-reaching. For agriculture, understanding the resilience mechanisms of ancient seeds could lead to new strategies for improving crop longevity and resistance to environmental stresses. Genetic analysis of these revived plants can also identify traits lost in modern cultivars due to selective breeding, offering a pathway to restore diversity and robustness to current food crops. Imagine cultivating a variety of wheat resistant to drought, using genetic information from a strain that thrived in similar conditions thousands of years ago.\n\nBeyond agriculture, ancient seeds provide a unique window into past environments and climate change. By analyzing the DNA of these plants, scientists can reconstruct ancient plant communities and understand how ecosystems responded to historical climatic shifts. This paleobotanical data is crucial for predicting how current ecosystems might react to ongoing climate change and for developing conservation strategies for endangered species.\n\nHowever, the process of reviving ancient seeds is fraught with challenges. The conditions required for germination must be precisely replicated, often involving careful control of temperature, moisture, and light. Contamination is another major concern; distinguishing true ancient seeds from modern contaminants requires rigorous archaeological context and advanced dating techniques like radiocarbon dating. Furthermore, the genetic integrity of extremely old seeds can be compromised, making successful germination and growth a rare event.\n\nEthical considerations also arise. Should scientists attempt to reintroduce species from ancient seeds into modern ecosystems? While it offers the potential to restore lost biodiversity, there are concerns about unintended ecological consequences, such as the introduction of ancient diseases or the disruption of existing food webs. Careful assessment and small-scale trials are essential before any large-scale reintroduction efforts are considered.\n\nThe scientific community continues to explore the limits of seed longevity. Seed banks around the world, such as the Svalbard Global Seed Vault, are modern efforts to preserve plant diversity for future generations, drawing lessons from nature's own long-term storage solutions. The study of ancient seeds not only pushes the boundaries of biological viability but also underscores the delicate balance between human intervention and natural processes. Each successful germination is a testament to the enduring power of life and a reminder of the precious genetic heritage contained within these tiny, unassuming packets.",
+          "questions": [
+            {
+              "type": "MCQ",
+              "question": "What is the primary significance of successfully germinating ancient seeds? [MCQ]",
+              "options": [
+                "A. It proves that plants can live indefinitely.",
+                "B. It provides insights into past ecosystems and plant survival.",
+                "C. It immediately solves modern agricultural problems.",
+                "D. It primarily showcases the power of modern scientific technology."
+              ],
+              "answer": "B",
+              "rationale": "The first paragraph states seeds offer 'an unparalleled glimpse into past ecosystems' and 'incredible survival strategies'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Which ancient seed set a record for the oldest known tree grown from a seed? [MCQ]",
+              "options": [
+                "A. Silene stenophylla",
+                "B. Methuselah",
+                "C. Phoenix dactylifera",
+                "D. A wheat variety from Masada"
+              ],
+              "answer": "B",
+              "rationale": "Paragraph 2 refers to the date palm seed 'dubbed 'Methuselah'' as representing 'the oldest known tree grown from a seed'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Where were the 32,000-year-old plant tissues of Silene stenophylla discovered? [MCQ]",
+              "options": [
+                "A. Masada, Israel",
+                "B. Svalbard Global Seed Vault",
+                "C. Kolyma River, Siberia",
+                "D. An unknown arctic location"
+              ],
+              "answer": "C",
+              "rationale": "Paragraph 3 states the seeds were 'preserved in permafrost near the Kolyma River in Siberia'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is a potential risk of reintroducing species from ancient seeds into modern ecosystems? [MCQ]",
+              "options": [
+                "A. It could make modern crops less resilient.",
+                "B. It might lead to new scientific breakthroughs.",
+                "C. It could disrupt existing food webs or introduce ancient diseases.",
+                "D. It might increase the genetic diversity of modern plants too much."
+              ],
+              "answer": "C",
+              "rationale": "Paragraph 7 mentions concerns about 'unintended ecological consequences, such as the introduction of ancient diseases or the disruption of existing food webs'."
+            },
+            {
+              "type": "TFNG",
+              "question": "Ancient seeds lose their genetic material completely after a few centuries. [TFNG]",
+              "answer": "False",
+              "rationale": "The text discusses seeds dormant for 'centuries or even millennia', successfully germinated, meaning genetic material is retained."
+            },
+            {
+              "type": "TFNG",
+              "question": "The plant Silene stenophylla was grown from mature, dormant seeds. [TFNG]",
+              "answer": "False",
+              "rationale": "Paragraph 3 states it was grown from 'immature seed embryos contained within the fruit'."
+            },
+            {
+              "type": "TFNG",
+              "question": "Ancient seeds can help scientists understand how past ecosystems reacted to climate change. [TFNG]",
+              "answer": "True",
+              "rationale": "Paragraph 5 states DNA analysis of these plants 'can reconstruct ancient plant communities and understand how ecosystems responded to historical climatic shifts'."
+            },
+            {
+              "type": "TFNG",
+              "question": "Radiocarbon dating is an unreliable method for dating ancient seeds. [TFNG]",
+              "answer": "False",
+              "rationale": "Paragraph 6 mentions 'advanced dating techniques like radiocarbon dating' for distinguishing ancient seeds."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "The date palm seed 'Methuselah' was found during excavations at _____, an ancient fortress in Israel. [SentenceCompletion]",
+              "answer": "Masada",
+              "rationale": "Paragraph 2 states the seed was found 'during excavations at Masada, an ancient fortress in Israel'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "The unique preservative properties of _____ were responsible for the long-term preservation of the Silene stenophylla tissues. [SentenceCompletion]",
+              "answer": "permafrost",
+              "rationale": "Paragraph 3 attributes the preservation to 'the unique preservative properties of permafrost'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "What kind of environmental stress might ancient seed resilience mechanisms help modern crops resist? [ShortAnswer]",
+              "answer": "drought",
+              "rationale": "Paragraph 4 suggests using ancient genetic information for a 'variety of wheat resistant to drought'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "What major concern must be managed when attempting to germinate ancient seeds to ensure authenticity? [ShortAnswer]",
+              "answer": "contamination",
+              "rationale": "Paragraph 6 lists 'Contamination' as a 'major concern' for distinguishing true ancient seeds."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "Which modern facility draws lessons from natural long-term seed storage to preserve plant diversity? [ShortAnswer]",
+              "answer": "Svalbard Global Seed Vault",
+              "rationale": "Paragraph 8 mentions the 'Svalbard Global Seed Vault' as a modern effort."
+            }
+          ]
+        },
+        {
+          "passageTitle": "The Ocean's Thermohaline Circulation: A Global Conveyor Belt",
+          "passageText": "The Earth's climate system is a complex interplay of atmospheric, oceanic, and terrestrial processes. Among the most influential of these is the ocean's thermohaline circulation, often referred to as the 'global conveyor belt'. This massive system of deep-ocean currents is driven by differences in temperature (thermo) and salinity (haline) of the seawater. It plays a crucial role in regulating global climate by transporting heat, carbon, and nutrients around the world, influencing everything from regional weather patterns to the distribution of marine life.\n\nThe thermohaline circulation begins primarily in the North Atlantic. Here, warm, salty surface waters from the tropics are carried northward by currents like the Gulf Stream. As these waters reach higher latitudes, they cool significantly, particularly in winter, transferring their heat to the atmosphere and moderating the climate of Western Europe. This cooling, combined with the loss of freshwater through evaporation (which leaves behind salt), increases the density of the surface water. When the water becomes dense enough, it sinks deep into the ocean, forming what is known as North Atlantic Deep Water (NADW).\n\nOnce at depth, the NADW flows southward, moving through the Atlantic basin, around the tip of Africa, and into the Indian and Pacific Oceans. In the Southern Ocean, the NADW mixes with even colder, denser water formed near Antarctica, creating Antarctic Bottom Water (AABW), the densest water mass in the world. This deep, cold water then spreads across the global ocean basins, slowly rising to the surface through a process called upwelling, particularly in the Pacific and Indian Oceans. This upwelling brings nutrient-rich water to the surface, fueling marine productivity.\n\nThe journey of a parcel of water through the entire conveyor belt can take hundreds to thousands of years. As the deep waters eventually return to the surface, they absorb heat and freshwater, decreasing their density and completing the cycle. This continuous circulation helps to redistribute heat from the equator towards the poles, preventing the tropics from overheating and the poles from freezing entirely. Without this oceanic heat transport, global temperature differences would be far more extreme, making many regions uninhabitable.\n\nScientists monitor the strength and stability of the thermohaline circulation closely, particularly in the context of climate change. There is concern that an influx of freshwater from melting glaciers and ice sheets, especially in the Arctic and Greenland, could reduce the salinity and therefore the density of the surface waters in the North Atlantic. This freshening could inhibit the sinking process that drives the NADW formation, potentially weakening or even shutting down the entire conveyor belt.\n\nSuch a slowdown or shutdown would have profound global impacts. Regional effects could include significantly colder winters in Western Europe, as less heat is transported northward. Globally, it could alter rainfall patterns, disrupt marine ecosystems by affecting nutrient distribution, and potentially accelerate global warming in some regions while causing localized cooling in others. The Younger Dryas event, a period of abrupt cooling in the Northern Hemisphere around 12,900 to 11,700 years ago, is often cited as a historical example of a rapid climate shift potentially linked to a disruption in thermohaline circulation caused by glacial meltwater.\n\nWhile the exact extent and timing of future changes remain uncertain, climate models predict a weakening of the thermohaline circulation under various greenhouse gas emission scenarios. The Intergovernmental Panel on Climate Change (IPCC) reports indicate a likely slowdown over the 21st century, though a complete shutdown is considered less probable in the short term. However, the potential for non-linear, abrupt changes remains a critical area of research.\n\nUnderstanding the thermohaline circulation is not just an academic exercise; it is vital for accurate climate predictions and for informing policy decisions aimed at mitigating the impacts of climate change. The delicate balance of temperature and salinity that orchestrates this vast oceanic dance highlights the interconnectedness of Earth's systems and the significant influence of the oceans on our planet's climate and habitability.",
+          "questions": [
+            {
+              "type": "MCQ",
+              "question": "What is the primary driver of the thermohaline circulation? [MCQ]",
+              "options": [
+                "A. Surface winds",
+                "B. Tidal forces",
+                "C. Differences in water temperature and salinity",
+                "D. Underwater volcanic activity"
+              ],
+              "answer": "C",
+              "rationale": "The first paragraph states the system 'is driven by differences in temperature (thermo) and salinity (haline)'."
+            },
+            {
+              "type": "MCQ",
+              "question": "How does the thermohaline circulation benefit Western Europe? [MCQ]",
+              "options": [
+                "A. It brings nutrient-rich water to their coastlines.",
+                "B. It causes significant global warming in the region.",
+                "C. It moderates their climate by transferring heat to the atmosphere.",
+                "D. It prevents the formation of North Atlantic Deep Water."
+              ],
+              "answer": "C",
+              "rationale": "Paragraph 2 states the warm waters 'transferring their heat to the atmosphere and moderating the climate of Western Europe'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is the densest water mass in the world, formed near Antarctica? [MCQ]",
+              "options": [
+                "A. North Atlantic Deep Water (NADW)",
+                "B. Antarctic Bottom Water (AABW)",
+                "C. Pacific Deep Water",
+                "D. Indian Ocean Surface Water"
+              ],
+              "answer": "B",
+              "rationale": "Paragraph 3 identifies 'Antarctic Bottom Water (AABW), the densest water mass in the world'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is a major concern regarding the thermohaline circulation in the context of climate change? [MCQ]",
+              "options": [
+                "A. It could reverse direction entirely.",
+                "B. It might become significantly stronger.",
+                "C. An influx of freshwater could weaken or shut it down.",
+                "D. It will lead to an overall cooling of the entire planet."
+              ],
+              "answer": "C",
+              "rationale": "Paragraph 5 highlights concern that 'an influx of freshwater from melting glaciers and ice sheets... could... weaken or even shut down the entire conveyor belt'."
+            },
+            {
+              "type": "TFNG",
+              "question": "The thermohaline circulation only transports heat; it does not affect carbon or nutrients. [TFNG]",
+              "answer": "False",
+              "rationale": "Paragraph 1 states it transports 'heat, carbon, and nutrients around the world'."
+            },
+            {
+              "type": "TFNG",
+              "question": "Evaporation of freshwater in the North Atlantic decreases the density of the surface water. [TFNG]",
+              "answer": "False",
+              "rationale": "Paragraph 2 states 'the loss of freshwater through evaporation (which leaves behind salt), increases the density of the surface water'."
+            },
+            {
+              "type": "TFNG",
+              "question": "Upwelling brings nutrient-rich water to the ocean surface. [TFNG]",
+              "answer": "True",
+              "rationale": "Paragraph 3 explains that upwelling 'brings nutrient-rich water to the surface, fueling marine productivity'."
+            },
+            {
+              "type": "TFNG",
+              "question": "Without the thermohaline circulation, global temperature differences would be less extreme. [TFNG]",
+              "answer": "False",
+              "rationale": "Paragraph 4 states 'global temperature differences would be far more extreme' without oceanic heat transport."
+            },
+            {
+              "type": "TFNG",
+              "question": "A complete shutdown of the thermohaline circulation is considered highly probable in the short term. [TFNG]",
+              "answer": "False",
+              "rationale": "Paragraph 7 notes that 'a complete shutdown is considered less probable in the short term'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "The thermohaline circulation is often called the 'global _____'. [SentenceCompletion]",
+              "answer": "conveyor belt",
+              "rationale": "Paragraph 1 refers to it as the 'global conveyor belt'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "The initial sinking process that drives the thermohaline circulation occurs primarily in the _____ Ocean. [SentenceCompletion]",
+              "answer": "North Atlantic",
+              "rationale": "Paragraph 2 states, 'The thermohaline circulation begins primarily in the North Atlantic'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "What is the name of the process by which deep ocean waters rise to the surface? [ShortAnswer]",
+              "answer": "upwelling",
+              "rationale": "Paragraph 3 describes 'slowly rising to the surface through a process called upwelling'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "What historical event is cited as a potential example of climate shift linked to thermohaline disruption? [ShortAnswer]",
+              "answer": "Younger Dryas",
+              "rationale": "Paragraph 6 mentions 'The Younger Dryas event... often cited as a historical example'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "Which international body reports on the likely slowdown of thermohaline circulation over the 21st century? [ShortAnswer]",
+              "answer": "IPCC",
+              "rationale": "Paragraph 7 states: 'The Intergovernmental Panel on Climate Change (IPCC) reports indicate a likely slowdown'."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "passages": [
+        {
+          "passageTitle": "The Sweet History of Cacao: From Ancient Ritual to Global Commodity",
+          "passageText": "A. Chocolate, in its myriad forms, is a universal indulgence, enjoyed by billions across the globe. Yet, few consumers are aware of the incredible journey of this beloved treat, originating not in a Swiss factory or Belgian patisserie, but deep within the rainforests of ancient Mesoamerica. For millennia, the cacao bean was revered not as a confectionary ingredient, but as a sacred component of religious rituals, an indicator of status, and even a form of currency. Its story is one of profound cultural significance, agricultural innovation, and eventually, global economic transformation.\n\nB. The earliest evidence of cacao processing points to the Olmec civilization (1500 BC - 400 BC) in southern Mexico. Archaeological findings show residues of theobromine in pottery vessels, suggesting the Olmecs fermented, roasted, and ground cacao beans to create a bitter, frothy beverage. This early concoction was likely consumed during religious ceremonies and by elite members, establishing cacao as an item of prestige. Subsequently, the Mayan civilization (250 AD - 900 AD) further integrated cacao, considering trees divine and beans a gift from the gods. Cacao was a potent symbol of life, used in marriage and funerary rites. Mayan rulers consumed spiced cacao beverages in elaborate rituals, and importantly, cacao beans functioned as a primary medium of exchange, serving as currency for goods and taxes. This dual role underscores cacao's profound economic and symbolic power.\n\nC. The Aztec empire (14th-16th centuries) inherited and intensified this reverence. Though not cultivating cacao extensively, they acquired vast quantities through tribute and trade. Emperor Montezuma II reportedly consumed copious amounts of ‘xocolatl’ – a cold, unsweetened, bitter drink often spiced with chili and vanilla, believed to confer wisdom and energy. Cacao beans were vital currency, used to purchase goods and pay soldiers. Its consumption was largely restricted to the nobility, warriors, and merchants, reinforcing its elite status and making it an integral part of the imperial power structure.\n\nD. The arrival of Europeans marked a pivotal turning point. Christopher Columbus briefly encountered cacao beans in 1502, but it was Hernán Cortés who, after observing Montezuma's reverence, introduced cacao to the Old World in the early 16th century. Initially, the bitter taste did not appeal to the Spanish palate. However, with the addition of sugar, honey, and spices like cinnamon, the beverage transformed into a sweet, hot drink, quickly gaining favor among the Spanish aristocracy. For decades, Spain maintained a monopoly, cultivating cacao in colonies and controlling its export, keeping the 'secret of chocolate' largely to themselves.\n\nE. The Spanish monopoly eventually broke in the 17th century, leading to chocolate's spread across Europe via Jesuit missionaries and royal intermarriages. It first appeared in monasteries, where recipes were experimented with, and in royal courts, becoming a fashionable, albeit expensive, drink. Chocolate cafes emerged in major cities, popularizing it among the wealthy. The 18th-century introduction of milk, often attributed to Hans Sloane, made it smoother and more palatable, paving the way for modern chocolate.\n\nF. The 19th century brought industrialization. In 1828, Dutch chemist Coenraad Johannes van Houten invented the cocoa press, separating cocoa butter from beans, producing fine cocoa powder and concentrated cocoa butter. This innovation dramatically reduced costs and facilitated solid chocolate production. In 1847, J.S. Fry & Sons created the first edible chocolate bar. These breakthroughs transformed chocolate from a labor-intensive beverage into a mass-produced confectionery. Switzerland became a hub for innovation, with companies like Lindt and Nestlé refining techniques like conching and adding milk powder to create milk chocolate.\n\nG. Today, chocolate is a global commodity, yet the industry faces significant ethical and sustainability challenges. Issues such as child labor, deforestation, and poverty among cacao farmers in West Africa draw scrutiny. Fair trade initiatives and sustainable sourcing programs aim to address these, promoting equitable practices and environmental stewardship. Consumers are increasingly demanding ethically produced and single-origin varieties. Despite its tumultuous history and ongoing challenges, cacao's allure remains undiminished. Scientific research explores dark chocolate's health benefits, particularly its antioxidant properties. From ancient ritual to mass-produced treat, cacao's journey is a testament to its enduring cultural and economic power.",
+          "questions": [
+            {
+              "type": "MatchingHeadings",
+              "question": "Which paragraph contains the following information? [MatchingHeadings] Paragraph B",
+              "options": [
+                "i. Early European adoption and the breakdown of a monopoly",
+                "ii. A shared history of cultural and economic significance in Mesoamerica",
+                "iii. The industrial revolution and the creation of solid chocolate",
+                "iv. Cacao's initial encounter with Europeans and its sweet evolution",
+                "v. Modern ethical dilemmas and future prospects",
+                "vi. The Olmec and Mayan origins of cacao consumption",
+                "vii. The Aztec empire's strict control and high regard for cacao"
+              ],
+              "answer": "vi",
+              "rationale": "Paragraph B details the Olmecs' and Mayans' early use and integration of cacao into their societies."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "Which paragraph contains the following information? [MatchingHeadings] Paragraph C",
+              "options": [
+                "i. Early European adoption and the breakdown of a monopoly",
+                "ii. A shared history of cultural and economic significance in Mesoamerica",
+                "iii. The industrial revolution and the creation of solid chocolate",
+                "iv. Cacao's initial encounter with Europeans and its sweet evolution",
+                "v. Modern ethical dilemmas and future prospects",
+                "vi. The Olmec and Mayan origins of cacao consumption",
+                "vii. The Aztec empire's strict control and high regard for cacao"
+              ],
+              "answer": "vii",
+              "rationale": "Paragraph C focuses on the Aztec empire's control over cacao and its elite consumption."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "Which paragraph contains the following information? [MatchingHeadings] Paragraph D",
+              "options": [
+                "i. Early European adoption and the breakdown of a monopoly",
+                "ii. A shared history of cultural and economic significance in Mesoamerica",
+                "iii. The industrial revolution and the creation of solid chocolate",
+                "iv. Cacao's initial encounter with Europeans and its sweet evolution",
+                "v. Modern ethical dilemmas and future prospects",
+                "vi. The Olmec and Mayan origins of cacao consumption",
+                "vii. The Aztec empire's strict control and high regard for cacao"
+              ],
+              "answer": "iv",
+              "rationale": "Paragraph D describes Cortés introducing cacao to Spain and its transformation with sugar."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "Which paragraph contains the following information? [MatchingHeadings] Paragraph E",
+              "options": [
+                "i. Early European adoption and the breakdown of a monopoly",
+                "ii. A shared history of cultural and economic significance in Mesoamerica",
+                "iii. The industrial revolution and the creation of solid chocolate",
+                "iv. Cacao's initial encounter with Europeans and its sweet evolution",
+                "v. Modern ethical dilemmas and future prospects",
+                "vi. The Olmec and Mayan origins of cacao consumption",
+                "vii. The Aztec empire's strict control and high regard for cacao"
+              ],
+              "answer": "i",
+              "rationale": "Paragraph E details the spread of chocolate beyond Spain and the end of its monopoly."
+            },
+            {
+              "type": "MatchingHeadings",
+              "question": "Which paragraph contains the following information? [MatchingHeadings] Paragraph F",
+              "options": [
+                "i. Early European adoption and the breakdown of a monopoly",
+                "ii. A shared history of cultural and economic significance in Mesoamerica",
+                "iii. The industrial revolution and the creation of solid chocolate",
+                "iv. Cacao's initial encounter with Europeans and its sweet evolution",
+                "v. Modern ethical dilemmas and future prospects",
+                "vi. The Olmec and Mayan origins of cacao consumption",
+                "vii. The Aztec empire's strict control and high regard for cacao"
+              ],
+              "answer": "iii",
+              "rationale": "Paragraph F describes the invention of the cocoa press and the first edible chocolate bar."
+            },
+            {
+              "type": "TFNG",
+              "question": "The first Europeans to encounter cacao beans fully understood their cultural importance. [TFNG]",
+              "answer": "False",
+              "rationale": "Columbus 'failed to recognize their significance' (Paragraph D)."
+            },
+            {
+              "type": "TFNG",
+              "question": "The Aztec empire grew most of its cacao supply within its capital city. [TFNG]",
+              "answer": "False",
+              "rationale": "Aztecs did not cultivate cacao extensively in Tenochtitlan due to climate (Paragraph C)."
+            },
+            {
+              "type": "TFNG",
+              "question": "The invention of the cocoa press made chocolate production more expensive. [TFNG]",
+              "answer": "False",
+              "rationale": "The cocoa press 'dramatically reduced the cost of chocolate production' (Paragraph F)."
+            },
+            {
+              "type": "TFNG",
+              "question": "Hans Sloane is widely credited with the invention of the first edible chocolate bar. [TFNG]",
+              "answer": "Not Given",
+              "rationale": "Sloane is linked to milk (Paragraph E), but J.S. Fry & Sons made the first bar (Paragraph F)."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "The Olmec civilization first processed cacao beans into a bitter, _______________ beverage. [SentenceCompletion]",
+              "answer": "frothy",
+              "rationale": "Paragraph B states the Olmecs created 'a bitter, frothy beverage'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "Mayan rulers and priests often flavored their cacao beverages with chili peppers, vanilla, or _______________. [SentenceCompletion]",
+              "answer": "honey",
+              "rationale": "Paragraph B mentions Mayan rulers consuming cacao flavored with 'chili peppers, vanilla, or honey'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "The Spanish initially found the taste of cacao unappealing until _______________ and other ingredients were added. [SentenceCompletion]",
+              "answer": "sugar",
+              "rationale": "Paragraph D states, 'with the addition of sugar, honey, and later spices... the beverage was transformed'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "Switzerland became a major center for chocolate _______________ in the 19th century. [SentenceCompletion]",
+              "answer": "innovation",
+              "rationale": "Paragraph F states, 'Switzerland... became a hub for chocolate innovation'."
+            }
+          ]
+        },
+        {
+          "passageTitle": "Dimming the Stars: The Ecological Impact of Artificial Light at Night",
+          "passageText": "A. From ancient campfires to modern LED cityscapes, artificial light has long been a defining feature of human civilization. However, the proliferation of artificial light at night (ALAN) has dramatically altered natural light cycles across the globe, creating what scientists refer to as \"light pollution.\" This phenomenon, often overlooked in environmental discussions, poses a significant and growing threat to biodiversity, ecosystem health, and even human well-being. Far from being a benign byproduct of progress, the constant glow of human activity is profoundly reshaping the natural world, impacting everything from the smallest insects to migratory birds and marine ecosystems.\n\nB. Light pollution encompasses several distinct forms. \"Skyglow\" is the diffuse illumination of the night sky over populated areas, reducing stellar visibility and extending for hundreds of kilometers. \"Glare\" refers to excessive brightness causing visual discomfort. \"Light trespass\" occurs when unwanted light spills into unintended areas, such as natural habitats. These forms collectively disrupt natural patterns of darkness, creating ecological traps and modifying essential behaviors of nocturnal and crepuscular species, which rely on darkness for navigation, foraging, and reproduction.\n\nC. Nocturnal animals are particularly vulnerable. Migratory birds use celestial cues for navigation; ALAN, especially skyglow, can disorient them, leading to collisions, exhaustion, and delayed migrations. Insect populations are severely affected, with many nocturnal insects fatally attracted to artificial lights, often circling until they die from exhaustion or become easy prey. This \"fatal attraction\" significantly impacts insect populations, vital pollinators and a crucial food source, disrupting entire food webs and leading to alarming declines in insect biomass in areas with high light pollution.\n\nD. The marine environment is equally impacted. Coastal lighting severely affects sea turtle hatchlings, which instinctively navigate towards the brightest horizon (naturally the moonlit ocean). Artificial beach lighting lures them inland, where they face predators, dehydration, or road traffic, drastically reducing survival. Coral reefs, sensitive ecosystems, rely on lunar cycles for spawning. ALAN can interfere with these cues, potentially desynchronizing mass spawning events and impairing reproductive success, thus threatening these vital underwater habitats.\n\nE. Even flora, traditionally thought less susceptible, experiences disruption. Plants rely on day-night cycles (photoperiodism) to regulate key processes like flowering, dormancy, and leaf shedding. Persistent ALAN can trick trees into extending their growing season, delaying leaf fall and making them more susceptible to frost. It can also alter flowering times, potentially disrupting pollinator relationships if plants flower when their insect partners are not active or are disoriented by light.\n\nF. Beyond wildlife, human health is also at risk. The human circadian rhythm is highly sensitive to light. Exposure to ALAN, particularly blue-rich light from modern LEDs, suppresses melatonin production, a hormone essential for sleep. This disruption can lead to sleep disorders and has been linked to increased risks of obesity, diabetes, depression, and certain cancers. The focus on energy efficiency in lighting often overlooks the biological impact of light spectrum and intensity on human and animal physiology.\n\nG. The cumulative effects of ALAN ripple through entire ecosystems. Disruptions to nocturnal insect populations can cascade through food webs, affecting insectivorous birds and bats. Modified predator-prey dynamics can emerge, with predators gaining an advantage from illuminated environments, increasing predation on light-disoriented prey. ALAN can also fragment habitats by creating barriers for light-averse species, limiting movement and reducing genetic exchange. The loss of truly dark environments thus undermines the resilience and stability of complex ecological communities.\n\nH. Addressing light pollution requires a multi-faceted approach. Shielding light fixtures to direct light downwards is crucial. Dimming lights during off-peak hours or using motion sensors can reduce unnecessary illumination. Employing warmer color temperatures of light (less blue) is less disruptive to wildlife and human sleep. The establishment of \"Dark Sky Reserves\" and public awareness campaigns are vital to promote responsible outdoor lighting practices and preserve pristine nocturnal environments. Striking a balance between necessary illumination and ecological preservation requires thoughtful urban planning, innovative lighting technologies, and strong policy frameworks.",
+          "questions": [
+            {
+              "type": "MCQ",
+              "question": "What is the primary focus of the passage regarding artificial light at night (ALAN)? [MCQ]",
+              "options": [
+                "A. Its role in enhancing urban safety and convenience.",
+                "B. Its economic benefits for energy companies.",
+                "C. Its detrimental impact on natural environments and living organisms.",
+                "D. Its technological evolution from ancient campfires to LEDs."
+              ],
+              "answer": "C",
+              "rationale": "The passage repeatedly highlights ALAN's 'significant and growing threat to biodiversity, ecosystem health' (Para A)."
+            },
+            {
+              "type": "MCQ",
+              "question": "Which type of light pollution is described as the diffuse illumination of the night sky over populated areas? [MCQ]",
+              "options": [
+                "A. Glare",
+                "B. Light trespass",
+                "C. Skyglow",
+                "D. Luminescence"
+              ],
+              "answer": "C",
+              "rationale": "Paragraph B defines 'Skyglow' as 'the diffuse illumination of the night sky over populated areas'."
+            },
+            {
+              "type": "MCQ",
+              "question": "How does ALAN primarily affect sea turtle hatchlings? [MCQ]",
+              "options": [
+                "A. It increases their natural predation rates on the beach.",
+                "B. It prevents them from emerging from their nests.",
+                "C. It disorients them, leading them away from the ocean.",
+                "D. It causes premature hatching due to increased warmth."
+              ],
+              "answer": "C",
+              "rationale": "Paragraph D states 'Artificial beach lighting often lures them inland, where they become vulnerable'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is one recommended mitigation strategy for light pollution? [MCQ]",
+              "options": [
+                "A. Increasing the intensity of blue-rich lights.",
+                "B. Encouraging widespread use of unshielded fixtures.",
+                "C. Directing light downwards using shielded fixtures.",
+                "D. Extending the period of illumination throughout the night."
+              ],
+              "answer": "C",
+              "rationale": "Paragraph H states, 'Shielding light fixtures so that light is directed downwards... is crucial'."
+            },
+            {
+              "type": "TFNG",
+              "question": "Light pollution is generally considered a more significant environmental issue than climate change. [TFNG]",
+              "answer": "False",
+              "rationale": "Paragraph A states light pollution is 'often overlooked in environmental discussions dominated by concerns like climate change'."
+            },
+            {
+              "type": "TFNG",
+              "question": "Only nocturnal animals are significantly affected by artificial light at night. [TFNG]",
+              "answer": "False",
+              "rationale": "The passage mentions crepuscular species (Para B), plants (Para E), and humans (Para F)."
+            },
+            {
+              "type": "TFNG",
+              "question": "The blue-rich light from modern LEDs can suppress melatonin production in humans. [TFNG]",
+              "answer": "True",
+              "rationale": "Paragraph F states blue-rich light 'suppresses melatonin production, a hormone essential for sleep'."
+            },
+            {
+              "type": "TFNG",
+              "question": "Dark Sky Reserves are established to attract more tourists to nocturnal environments. [TFNG]",
+              "answer": "Not Given",
+              "rationale": "Paragraph H mentions Dark Sky Reserves 'to preserve pristine nocturnal environments', but not for tourism."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "Light pollution modifies essential _______________ of nocturnal and crepuscular species. [SentenceCompletion]",
+              "answer": "behaviors",
+              "rationale": "Paragraph B states light pollution modifies 'essential behaviors of nocturnal and crepuscular species'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "Many nocturnal insects are fatally _______________ to artificial lights. [SentenceCompletion]",
+              "answer": "attracted",
+              "rationale": "Paragraph C states 'many nocturnal insects, such as moths, are fatally attracted to artificial lights'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "The timing of coral _______________ is often cued by the lunar cycle. [SentenceCompletion]",
+              "answer": "spawning",
+              "rationale": "Paragraph D explains that 'The timing of coral spawning... is often cued by the lunar cycle'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "Plants rely on _______________ to regulate processes like flowering and leaf shedding. [SentenceCompletion]",
+              "answer": "photoperiodism",
+              "rationale": "Paragraph E states plants rely on 'day-night cycles (photoperiodism) to regulate key physiological processes'."
+            },
+            {
+              "type": "SentenceCompletion",
+              "question": "The loss of truly dark environments undermines the _______________ and stability of complex ecological communities. [SentenceCompletion]",
+              "answer": "resilience",
+              "rationale": "Paragraph G states, 'The loss of truly dark environments... undermines the resilience and stability of complex ecological communities'."
+            }
+          ]
+        },
+        {
+          "passageTitle": "The Elusive Landscape of Memory: Encoding, Storage, and Retrieval",
+          "passageText": "A. Memory is the bedrock of human experience, shaping identity, enabling learning, and allowing us to navigate the world. From recalling a childhood scent to complex equations, storing and retrieving information is fundamental to consciousness. Yet, memory is not a perfect recording device; it is a dynamic, reconstructive process, often flawed, and surprisingly susceptible to change. The intricate mechanisms by which our brains encode, store, and retrieve information, and why we often forget, remain subjects of profound scientific inquiry.\n\nB. Psychologists categorize memory into distinct systems. Sensory memory briefly holds fleeting sensory impressions (milliseconds). Short-term memory (STM), or working memory, holds limited information (5-9 items) for about 20-30 seconds, crucial for immediate tasks. Long-term memory (LTM) is vast, potentially limitless in capacity and duration. LTM subdivides into explicit (declarative) memory, involving conscious recall of facts (semantic) and events (episodic), and implicit (non-declarative) memory, operating unconsciously for skills, habits, and conditioning.\n\nC. The journey into LTM begins with encoding: converting sensory information into a storable brain form. Effective encoding requires attention and deeper processing, such as elaborative rehearsal (connecting new to existing knowledge) and organization. Simple repetition (maintenance rehearsal) is less effective for long-term retention than actively considering meaning and relevance. More connections made during encoding create more retrieval pathways.\n\nD. Stored information must be maintained over time through consolidation, stabilizing fragile new memories into permanent forms. The hippocampus is critical for consolidating explicit memories but doesn't store them permanently. Consolidated memories distribute across various cortical regions. Synaptic plasticity, the ability of neuronal connections to strengthen or weaken, forms the cellular basis of memory storage.\n\nE. Retrieval is accessing stored information, through recall (spontaneous recollection) or recognition (identifying learned information). Retrieval is significantly aided by cues, internal or external stimuli. The context of encoding also serves as a powerful retrieval cue; remembering is often easier in the same environment or emotional state as when learned, known as context-dependent or state-dependent memory.\n\nF. Forgetting, though frustrating, is vital for filtering irrelevant information. Decay theory suggests memories fade if unused. Interference theory proposes other memories block retrieval: proactive (old interferes with new) or retroactive (new interferes with old). Motivated forgetting, where painful memories are unconsciously suppressed, is scientifically debated.\n\nG. Human memory's most striking characteristic is its reconstructive nature. We don't retrieve perfect recordings; we reconstruct, filling gaps with inferences or suggestions. This makes memory susceptible to distortion and false memories. Eyewitness testimony, for example, is notoriously unreliable, as stress, leading questions, and post-event information can alter recollections. Research demonstrates how easily false memories can be implanted, showing memories are dynamic narratives, not always faithful records.\n\nH. Memory can be enhanced. Mnemonic devices (acronyms, rhymes, method of loci) aid encoding and retrieval. Spaced repetition is more effective than cramming. Sleep is critical for memory consolidation, transferring memories from hippocampus to cortical storage during deep sleep. Exercise, healthy diet, and stress management also support memory function.\n\nI. The neurological basis of memory lies in neuronal connections, strengthened via long-term potentiation (LTP). Different brain regions specialize in memory types: hippocampus for new explicit memories, amygdala for emotional ones, cerebellum for procedural. Damage (injury, Alzheimer's) causes amnesia, highlighting memory systems' complexity. Understanding these mechanisms offers hope for memory disorder interventions.",
+          "questions": [
+            {
+              "type": "MCQ",
+              "question": "Which of the following best describes the author's view of human memory? [MCQ]",
+              "options": [
+                "A. It is a perfect and unchanging record of past events.",
+                "B. It is a dynamic and often flawed reconstructive process.",
+                "C. It is primarily concerned with storing factual information.",
+                "D. It is immune to external influences or suggestions."
+              ],
+              "answer": "B",
+              "rationale": "Paragraph A states, 'memory is not a perfect recording device; it is a dynamic, reconstructive process, often flawed'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is the approximate duration for which short-term memory typically holds information? [MCQ]",
+              "options": [
+                "A. Milliseconds",
+                "B. A few hours",
+                "C. About 20-30 seconds",
+                "D. Indefinitely"
+              ],
+              "answer": "C",
+              "rationale": "Paragraph B states Short-term memory 'holds... for about 20-30 seconds'."
+            },
+            {
+              "type": "MCQ",
+              "question": "What is meant by 'elaborative rehearsal' in the context of memory encoding? [MCQ]",
+              "options": [
+                "A. Simply repeating information until it is learned.",
+                "B. Connecting new information to existing knowledge.",
+                "C. Recalling information spontaneously without cues.",
+                "D. Ignoring irrelevant details to focus on key facts."
+              ],
+              "answer": "B",
+              "rationale": "Paragraph C describes elaborative rehearsal as 'connecting new information to existing knowledge'."
+            },
+            {
+              "type": "MCQ",
+              "question": "Which brain structure is primarily responsible for consolidating explicit memories? [MCQ]",
+              "options": [
+                "A. The cerebellum",
+                "B. The amygdala",
+                "C. The hippocampus",
+                "D. The frontal lobe"
+              ],
+              "answer": "C",
+              "rationale": "Paragraph D states, 'The hippocampus... plays a critical role in consolidating explicit memories'."
+            },
+            {
+              "type": "TFNG",
+              "question": "Sensory memory has an almost limitless capacity. [TFNG]",
+              "answer": "False",
+              "rationale": "Sensory memory is 'briefest' and 'fleeting' (Paragraph B), while LTM is 'limitless'."
+            },
+            {
+              "type": "TFNG",
+              "question": "Long-term memory is always consciously accessible. [TFNG]",
+              "answer": "False",
+              "rationale": "LTM includes implicit memory, which 'operates unconsciously' (Paragraph B)."
+            },
+            {
+              "type": "TFNG",
+              "question": "The hippocampus permanently stores consolidated explicit memories. [TFNG]",
+              "answer": "False",
+              "rationale": "The hippocampus 'does not store them permanently' (Paragraph D)."
+            },
+            {
+              "type": "TFNG",
+              "question": "Decay theory suggests that memories actively interfere with each other. [TFNG]",
+              "answer": "False",
+              "rationale": "Decay theory suggests memories 'fade over time if not regularly accessed', while interference theory involves blocking (Paragraph F)."
+            },
+            {
+              "type": "TFNG",
+              "question": "Eyewitness testimony is generally considered a highly reliable form of evidence. [TFNG]",
+              "answer": "False",
+              "rationale": "Eyewitness testimony 'can be notoriously unreliable' due to various factors (Paragraph G)."
+            },
+            {
+              "type": "TFNG",
+              "question": "Cramming for an exam is more effective than spaced repetition for long-term retention. [TFNG]",
+              "answer": "False",
+              "rationale": "Spaced repetition 'is far more effective than cramming' (Paragraph H)."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "What is another name for short-term memory? [ShortAnswer]",
+              "answer": "working memory",
+              "rationale": "Paragraph B states, 'Short-term memory (STM), also known as working memory'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "What kind of memory involves conscious recall of facts? [ShortAnswer]",
+              "answer": "semantic memory",
+              "rationale": "Paragraph B mentions 'explicit (declarative) memory, which involves conscious recall... (e.g., semantic for facts)'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "What is the cellular basis of memory storage? [ShortAnswer]",
+              "answer": "synaptic plasticity",
+              "rationale": "Paragraph D states, 'Synaptic plasticity... is the cellular basis of memory storage'."
+            },
+            {
+              "type": "ShortAnswer",
+              "question": "What is the process of spontaneously bringing information to mind called? [ShortAnswer]",
+              "answer": "recall",
+              "rationale": "Paragraph E describes retrieval as 'recall (spontaneously bringing information to mind)'."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
